@@ -2208,3 +2208,136 @@ section,
 .blog-details-page .sidebar {
   padding-left: 20px;
 }
+
+/*--------------------------------------------------------------
+# WhatsApp Floating Button
+--------------------------------------------------------------*/
+.whatsapp-float {
+  position: fixed;
+  right: 15px;
+  bottom: 70px;
+  z-index: 99998;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #25D366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 18px rgba(37, 211, 102, 0.55);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.whatsapp-float i {
+  font-size: 28px;
+  color: #fff;
+  line-height: 0;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 28px rgba(37, 211, 102, 0.75);
+}
+
+.whatsapp-float::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #25D366;
+  animation: wa-pulse 2.2s ease-out infinite;
+  z-index: -1;
+}
+
+.whatsapp-float .wa-label {
+  position: absolute;
+  right: 66px;
+  background: #fff;
+  color: #075E54;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  white-space: nowrap;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  transform: translateX(8px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
+}
+
+.whatsapp-float:hover .wa-label {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@keyframes wa-pulse {
+  0%   { transform: scale(1);   opacity: 0.75; }
+  70%  { transform: scale(1.6); opacity: 0; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+/*--------------------------------------------------------------
+# WhatsApp Inline CTA (blog posts & property pages)
+--------------------------------------------------------------*/
+.wa-cta-box {
+  background: linear-gradient(135deg, #075E54 0%, #128C7E 100%);
+  border-radius: 14px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 36px 0 10px;
+}
+
+.wa-cta-box .wa-cta-text h5 {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.wa-cta-box .wa-cta-text p {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.88rem;
+  margin: 0;
+}
+
+.wa-cta-box .wa-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #25D366;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.wa-cta-box .wa-cta-btn:hover {
+  background: #1ebe5d;
+  transform: scale(1.04);
+  color: #fff;
+}
+
+.wa-cta-box .wa-cta-btn i {
+  font-size: 1.2rem;
+  line-height: 0;
+}
+
+@media (max-width: 576px) {
+  .wa-cta-box {
+    flex-direction: column;
+    text-align: center;
+    padding: 22px 20px;
+  }
+}
