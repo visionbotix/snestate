@@ -74,7 +74,45 @@
     <priority>0.85</priority>
   </url>
 
-  <!-- New SEO Blog Posts – High Priority -->
+  <!-- New Cheap/Installment/Marla/Farmhouse/Comparison Blog Posts -->
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=cheap-plot-for-sale-pir-sohawa-budget-buyers-guide-2026</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=5-marla-10-marla-plot-hilly-areas-islamabad-price-guide-2026</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=plot-on-installments-near-islamabad-easy-payment-plan-2026</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=cheap-farmhouse-for-sale-near-islamabad-pir-sohawa-khanpur-murree</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=murree-vs-abbottabad-vs-pir-sohawa-best-property-investment-2026</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=cheap-property-near-islamabad-under-50-lakh-top-locations-2026</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.92</priority>
+  </url>
+
+  <!-- Previously Added SEO Blog Posts – High Priority -->
   <url>
     <loc>https://snestate.com/blog-details.html?post=land-for-sale-pir-sohawa-complete-buyers-guide-2026</loc>
     <lastmod>2026-04-27</lastmod>

@@ -1,5 +1,388 @@
 const blogPosts = [
     {
+        id: 31,
+        slug: "cheap-property-near-islamabad-under-50-lakh-top-locations-2026",
+        title: "Cheap Property Near Islamabad Under 50 Lakh: Top 8 Locations 2026",
+        date: "May 04, 2026",
+        author: "Sardar Naseer",
+        image: "assets/img/properties/property-1.jpg",
+        category: "Investment",
+        snippet: "Looking for cheap property near Islamabad under 50 lakh? Discover 8 affordable locations where you can buy plots, land, and farmhouse plots on a tight budget in 2026.",
+        content: `
+            <p>Finding <strong>cheap property near Islamabad under 50 lakh</strong> is still very much possible if you know where to look. While central Islamabad sectors like F and G have become expensive, the surrounding areas — particularly the hilly zones, KPK border regions, and developing peripheries — still offer genuine value. Whether you have a budget of PKR 25 lakh, 30 lakh, or 50 lakh, this guide breaks down exactly where to invest.</p>
+
+            <h3>Why Budget Property Near Islamabad Makes Sense</h3>
+            <p>With Pakistan's urban population growing at 3% annually and Islamabad expanding in every direction, even the most peripheral land near the capital is destined to appreciate. Buying <strong>cheap land near Islamabad</strong> today at under 50 lakh is the same strategy that made countless investors wealthy in the early days of B-17 and Bahria Town — they bought cheap before the infrastructure caught up.</p>
+
+            <h3>1. Pir Sohawa Surrounding Villages — Under 50 Lakh</h3>
+            <p>On the outskirts of the main Pir Sohawa corridor, especially in the smaller villages approaching from Bhara Kahu, you can still find <strong>cheap plots near Pir Sohawa under 50 lakh</strong>. These are typically 5-7 Marla plots in quieter areas. The scenic value is identical; the price is dramatically lower than the Monal Road main strip.</p>
+
+            <h3>2. Bhara Kahu Surroundings — 25-45 Lakh</h3>
+            <p>Bhara Kahu is the entry point to the hilly areas of Islamabad and remains one of the most affordable locations for small residential plots. A 5 Marla plot here ranges from PKR 25-45 lakh. Excellent connectivity via the main Islamabad-Murree Road makes it very practical for daily commuters.</p>
+
+            <h3>3. Khanpur Haripur — 25-50 Lakh</h3>
+            <p>Haripur district offers some of the best value per Marla of any area within 50 km of Islamabad. A 5 Marla residential plot in an approved Haripur society starts from PKR 25 lakh. This is exceptional value considering the location, amenities, and future CPEC-driven appreciation potential.</p>
+
+            <h3>4. Havelian Near Abbottabad — 20-45 Lakh</h3>
+            <p>Havelian, located between Haripur and Abbottabad, offers the cheapest residential plots in the broader Islamabad-Abbottabad corridor. A 5 Marla plot here starts from PKR 20 lakh in some societies. With the Havelian Dry Port and KKH expansion, this is a long-term gem.</p>
+
+            <h3>5. Rawat and Koral — 30-50 Lakh</h3>
+            <p>On Islamabad's eastern periphery, areas like Rawat and Koral offer affordable residential plots close to the GT Road. As the Islamabad Ring Road develops, these areas are expected to see significant price jumps. Under 50 lakh buys you a decent plot today.</p>
+
+            <h3>6. I-14 and I-15 CDA Sectors — 40-55 Lakh</h3>
+            <p>For buyers who want a CDA-approved address, I-14 and I-15 remain the most affordable official Islamabad sectors. A 5 Marla plot in I-14 is one of the best <strong>cheap plots in Islamabad under 50 lakh</strong> with full government backing.</p>
+
+            <h3>7. Mera Pakistan Housing Scheme Areas — 25-40 Lakh</h3>
+            <p>The government's affordable housing schemes near Islamabad target exactly this budget segment. Properly verified units in Mera Pakistan or similar initiatives are available under 50 lakh with instalment-based payment plans.</p>
+
+            <h3>8. Villages Along Islamabad-Murree Expressway — 20-45 Lakh</h3>
+            <p>Small villages and hamlets along the Islamabad-Murree expressway offer raw land and simple plots at very competitive prices. These are for patient investors with a 5-10 year horizon who understand that highway proximity always drives appreciation.</p>
+
+            <h3>Tips for Buying Cheap Property Near Islamabad</h3>
+            <ul>
+                <li>Never pay without a verified Fard (land record) from the local revenue office</li>
+                <li>Cheap does not mean unverified — always check CDA/RDA/HATA approval status</li>
+                <li>Visit the site in person — many "cheap plots" are in flood zones or steep terrain</li>
+                <li>Ask about utility availability — water, electricity, and gas connectivity matter</li>
+                <li>Compare at least 3 agents before deciding</li>
+            </ul>
+
+            <p>SN Estate specialises in finding the best <strong>cheap property near Islamabad</strong> for every budget. Call us at +92 302 8866000 — our consultants will match you with verified listings within your exact budget.</p>
+        `
+    },
+    {
+        id: 30,
+        slug: "murree-vs-abbottabad-vs-pir-sohawa-best-property-investment-2026",
+        title: "Murree vs Abbottabad vs Pir Sohawa: Best Place to Buy Property in 2026?",
+        date: "May 04, 2026",
+        author: "Investment Guru",
+        image: "assets/img/properties/property-2.jpg",
+        category: "Investment",
+        snippet: "Can't decide between Murree, Abbottabad, and Pir Sohawa for your property investment? Our head-to-head comparison covers price, appreciation, rental yield, and lifestyle to help you choose the best location in 2026.",
+        content: `
+            <p>If you are searching for property in northern Pakistan, you have almost certainly been torn between three incredible options: <strong>Murree, Abbottabad, and Pir Sohawa</strong>. All three offer cool mountain climates, stunning scenery, and strong investment fundamentals — but they serve very different buyer profiles. This honest, data-driven comparison will help you decide where to put your money in 2026.</p>
+
+            <h3>Pir Sohawa: Islamabad's Closest Mountain Escape</h3>
+            <p><strong>Who it's for:</strong> Islamabad residents, investors wanting minimum travel time, those seeking plot/farmhouse land near the capital.</p>
+            <p><strong>Plot prices (2026):</strong> 5 Marla: PKR 40-90 lakh | 1 Kanal: PKR 1.5-4 crore+</p>
+            <p><strong>Cheap options available?</strong> Yes — village outskirts and Bhara Kahu surroundings offer plots under PKR 50 lakh. Cheap plots in the hilly area of Islamabad are still findable with local knowledge.</p>
+            <p><strong>Appreciation rate:</strong> 20-30% per annum on Monal Road corridor. Slower (10-15%) in surrounding villages.</p>
+            <p><strong>Rental yield:</strong> Moderate. Weekend farmhouse rentals are growing but still developing as an industry. PKR 20,000-60,000 per weekend for a good farmhouse.</p>
+            <p><strong>Best for:</strong> Land banking, farmhouse development, weekend retreat that you can reach in 30 minutes from Zero Point.</p>
+            <p><strong>Cheap plot for sale in Pir Sohawa verdict:</strong> Best value-for-proximity. If you want cheap land close to Islamabad with mountain lifestyle, this is the winner.</p>
+
+            <h3>Murree: The Tourist Goldmine</h3>
+            <p><strong>Who it's for:</strong> Investors seeking rental income, holiday home buyers, hospitality entrepreneurs.</p>
+            <p><strong>House prices (2026):</strong> Small cottage: PKR 80 lakh-2 crore | Bhurban villa: PKR 4-12 crore+</p>
+            <p><strong>Cheap options available?</strong> Ayubia and Dungagali offer <strong>cheap houses near Murree</strong> from PKR 60-90 lakh. Patriata is mid-range. Central Murree/Bhurban is expensive.</p>
+            <p><strong>Appreciation rate:</strong> 15-20% per annum. Tourism demand keeps values strong but supply constraints limit explosive growth.</p>
+            <p><strong>Rental yield:</strong> HIGHEST of the three. Peak season (May-August, December-February) can generate PKR 50,000-200,000+ per month. A fully let property can pay for itself in 8-12 years.</p>
+            <p><strong>Best for:</strong> Income-generating holiday properties, guest houses, AirBnB-style rentals, long-term capital store.</p>
+            <p><strong>Cheap house for sale in Murree verdict:</strong> If rental income is your goal, Murree wins — but expect to pay more upfront. Look at Galliyat towns for affordable entry points.</p>
+
+            <h3>Abbottabad: The Safe, Steady Performer</h3>
+            <p><strong>Who it's for:</strong> Families relocating from Islamabad/Rawalpindi, retirees, expats, end-users wanting a full-time home in a quality city.</p>
+            <p><strong>Prices (2026):</strong> 5 Marla house: PKR 80 lakh-1.5 crore | 10 Marla plot: PKR 70 lakh-1.8 crore</p>
+            <p><strong>Cheap options available?</strong> Yes — <strong>cheap plots for sale in Abbottabad</strong> start from PKR 35 lakh in societies outside Cantt. Havelian is cheapest. Nawan Shehr is mid-range.</p>
+            <p><strong>Appreciation rate:</strong> 15-20% per annum, driven by genuine end-user demand. The most stable of the three markets — prices don't crash because people actually live here.</p>
+            <p><strong>Rental yield:</strong> Moderate. Student housing near Army Burn Hall and Abbottabad University performs well. Long-term rental market is stable.</p>
+            <p><strong>Best for:</strong> Permanent relocation, family home purchase, stable long-term investment, retirement planning.</p>
+            <p><strong>Cheap house for sale in Abbottabad verdict:</strong> Best for end-users and retirees. Safest market, most stable returns, best lifestyle-to-cost ratio of any mountain city in Pakistan.</p>
+
+            <h3>The Verdict: Which Should You Choose?</h3>
+            <table style="width:100%; border-collapse:collapse; margin:20px 0;">
+                <tr style="background:#f5f5f5;">
+                    <th style="padding:10px; border:1px solid #ddd; text-align:left;">Goal</th>
+                    <th style="padding:10px; border:1px solid #ddd;">Pir Sohawa</th>
+                    <th style="padding:10px; border:1px solid #ddd;">Murree</th>
+                    <th style="padding:10px; border:1px solid #ddd;">Abbottabad</th>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;">Cheapest entry</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">✅</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">❌</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">✅</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:10px; border:1px solid #ddd;">Highest rental income</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">❌</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">✅</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">❌</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;">Best for families</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">❌</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">❌</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">✅</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:10px; border:1px solid #ddd;">Closest to Islamabad</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">✅</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">❌</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">❌</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;">Fastest appreciation</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">✅</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">❌</td>
+                    <td style="padding:10px; border:1px solid #ddd; text-align:center;">❌</td>
+                </tr>
+            </table>
+
+            <p>Whatever your choice, SN Estate has verified listings across all three locations. Call us at +92 302 8866000 — we will help you find the right property at the right price.</p>
+        `
+    },
+    {
+        id: 29,
+        slug: "cheap-farmhouse-for-sale-near-islamabad-pir-sohawa-khanpur-murree",
+        title: "Cheap Farmhouse for Sale Near Islamabad: Pir Sohawa, Khanpur & Murree 2026",
+        date: "May 04, 2026",
+        author: "SN Team",
+        image: "assets/img/properties/pir-sohawa.png",
+        category: "Residential Real Estate",
+        snippet: "Looking for a cheap farmhouse for sale near Islamabad? Explore affordable farmhouse plots and built farmhouses in Pir Sohawa, Khanpur Dam, Murree, and the Galliyat region.",
+        content: `
+            <p>The dream of owning a <strong>farmhouse near Islamabad</strong> has never been more accessible. While luxury farmhouses on prime Pir Sohawa Road command crore-level prices, there is a thriving market for <strong>cheap farmhouses for sale near Islamabad</strong> if you expand your search slightly beyond the headline locations. This guide shows you exactly where to find affordable farmhouse plots and built farmhouses within 1-2 hours of the capital.</p>
+
+            <h3>What Counts as a "Cheap Farmhouse"?</h3>
+            <p>In the context of properties near Islamabad, a <strong>cheap farmhouse for sale</strong> typically means:</p>
+            <ul>
+                <li>A farmhouse plot (1-4 Kanal) priced under PKR 1.5 crore</li>
+                <li>A built farmhouse (with basic amenities) under PKR 2.5 crore</li>
+                <li>A raw agricultural/farmhouse land plot under PKR 80 lakh per Kanal</li>
+            </ul>
+            <p>By these standards, there are genuine affordable options within easy reach of Islamabad in 2026.</p>
+
+            <h3>Cheap Farmhouse Plots in Pir Sohawa Surroundings</h3>
+            <p>The main Monal Road in Pir Sohawa has become expensive, but move slightly off the main road — into the side valleys, village approaches, and less-promoted corridors — and you find <strong>cheap farmhouse land near Pir Sohawa</strong> at PKR 60-120 lakh per Kanal. These plots have the same stunning Margalla Hills scenery without the Monal Road premium. SN Estate has exclusive access to several such listings.</p>
+
+            <h3>Cheap Farmhouse Near Khanpur Dam</h3>
+            <p>Khanpur Dam is the most exciting area for <strong>cheap farmhouses near Islamabad</strong> right now. Hillside farmhouse plots overlooking the reservoir are available from PKR 50-90 lakh per Kanal — extraordinary value for a dam-view property. Waterfront plots are more expensive but hillside ones with partial views offer incredible bang for your money. The growing eco-tourism scene means these properties are rapidly developing rental income potential.</p>
+
+            <h3>Cheap Farmhouse in Galliyat (Murree/Nathiagali Area)</h3>
+            <p>Skip central Murree and head slightly further to the Galliyat towns — Ayubia, Dungagali, Thandiani, and Nathiagali — where <strong>cheap farmhouses for sale in the Murree region</strong> are still available. A small built cottage or farmhouse in Ayubia can start from PKR 80-150 lakh, offering cool summers, pine forest surroundings, and genuine mountain living at a fraction of Bhurban prices.</p>
+
+            <h3>Cheap Farmhouse Near Abbottabad (Shimla Hill / Village Areas)</h3>
+            <p>The agricultural and farmhouse land on the outskirts of Abbottabad — particularly along the Shimla Hill road and in surrounding villages — offers very <strong>cheap farmhouse land near Abbottabad</strong> from PKR 40-80 lakh per Kanal. For buyers relocating to Abbottabad, building a farmhouse-style home here gives the best lifestyle per rupee in the entire region.</p>
+
+            <h3>What to Build on a Cheap Farmhouse Plot</h3>
+            <p>A grey structure for a basic 2-bedroom farmhouse cottage costs approximately PKR 50-80 lakh in 2026. Add finishing and you are looking at PKR 1-1.5 crore total investment including the land. This is how smart investors build a fully customised <strong>cheap farmhouse near Islamabad</strong> — buy the land cheap, build simple and beautiful, and enjoy returns that far exceed any bank deposit.</p>
+
+            <h3>Tax Benefits of Farmhouse Land</h3>
+            <p>In Pakistan, agricultural land classified as farmhouse land has historically attracted lower stamp duty and CVT compared to residential plots. Always verify the land classification with your lawyer, as this can significantly reduce your total acquisition cost.</p>
+
+            <p>Contact SN Estate at +92 302 8866000 for our current portfolio of cheap farmhouse plots and built farmhouses near Islamabad, Pir Sohawa, Khanpur Dam, and across the region.</p>
+        `
+    },
+    {
+        id: 28,
+        slug: "plot-on-installments-near-islamabad-easy-payment-plan-2026",
+        title: "Plot on Installments Near Islamabad: Best Societies with Easy Payment Plans 2026",
+        date: "May 04, 2026",
+        author: "Sardar Naseer",
+        image: "assets/img/properties/property-3.jpg",
+        category: "Investment",
+        snippet: "Want to buy a plot on installments near Islamabad? Discover housing societies offering easy payment plans for plots in Islamabad, Pir Sohawa, Khanpur, Abbottabad, and the hilly areas of Pakistan.",
+        content: `
+            <p>For millions of Pakistanis, buying a <strong>plot on installments near Islamabad</strong> is the most practical path to property ownership. With rising real estate prices and limited liquid capital, instalment-based payment plans allow buyers to secure a plot with a small down payment and spread the remaining cost over 2-5 years. In 2026, many housing societies and private developers are offering highly attractive <strong>easy instalment plans for plots near Islamabad</strong>.</p>
+
+            <h3>Why Buying on Installments Makes Sense Right Now</h3>
+            <p>Property prices near Islamabad are appreciating at 15-25% annually. If you buy a <strong>plot on easy instalments</strong> today and pay over 3 years, the plot will likely be worth 40-60% more by the time you finish paying — meaning your actual real cost in inflation-adjusted terms is extremely low. This is one of the most powerful wealth-building strategies available to ordinary Pakistanis.</p>
+
+            <h3>Types of Installment Plans Available</h3>
+            <ul>
+                <li><strong>Down payment + monthly instalments:</strong> Typically 20-30% down, balance over 2-4 years</li>
+                <li><strong>Quarterly payment plans:</strong> Lower monthly burden, popular for salaried buyers</li>
+                <li><strong>Pre-launch installment prices:</strong> Lowest prices available, locked in before project launch</li>
+                <li><strong>Bank-backed mortgage plans:</strong> Available on some approved CDA/RDA schemes</li>
+            </ul>
+
+            <h3>Best Areas for Plots on Installments Near Islamabad</h3>
+
+            <h4>Hilly Areas — Pir Sohawa Road Corridor</h4>
+            <p>Several smaller private housing projects along the Pir Sohawa Road offer <strong>plot files and plots on instalments</strong> in the hilly areas of Islamabad. These are ideal for buyers who want Pir Sohawa's scenery and lifestyle at a budget-friendly monthly payment. SN Estate has exclusive access to instalment-based listings in this corridor.</p>
+
+            <h4>Khanpur Haripur Housing Schemes</h4>
+            <p>Multiple CDA/HATA-approved (or pending) housing societies in Haripur district offer <strong>plots on easy installments</strong> starting from PKR 5,000-15,000 per month (depending on plot size). These are among the most affordable monthly payments for land near Islamabad.</p>
+
+            <h4>Abbottabad Housing Societies</h4>
+            <p>Several established and upcoming housing schemes in Abbottabad offer 3-5 year instalment plans. A 5 Marla <strong>plot in Abbottabad on installments</strong> can be secured with as little as PKR 5-8 lakh down payment.</p>
+
+            <h4>B-17 Multi Gardens Extensions</h4>
+            <p>B-17's newer phases continue to offer <strong>plots on installments in Islamabad</strong> — one of the few CDA-area schemes with structured payment plans. Very popular with middle-class buyers and overseas Pakistanis.</p>
+
+            <h4>New Societies Along Haripur-Abbottabad Expressway</h4>
+            <p>The improved connectivity via the Hazara Motorway and regional expressways is spawning dozens of new housing societies offering <strong>easy instalment plots in KPK near Islamabad</strong> at very competitive rates.</p>
+
+            <h3>Plot Files — The Cheapest Way to Enter the Market</h3>
+            <p>A <strong>plot file for sale near Islamabad</strong> is an allocation certificate that gives you a right to a plot once the society develops the land. Plot files are the earliest and cheapest stage of investment. They carry higher risk but deliver the highest returns — often 100-200% gains by the time of possession. SN Estate deals in verified plot files for select projects.</p>
+
+            <h3>Warning Signs to Avoid</h3>
+            <ul>
+                <li>Societies offering instalments with no NOC or approval — high fraud risk</li>
+                <li>Very low monthly amounts with unusually high balloon payments at end</li>
+                <li>Promises of possession within 6-12 months in undeveloped areas</li>
+                <li>No written agreement or only a verbal commitment</li>
+            </ul>
+
+            <p>At SN Estate, we only promote <strong>plots on installments near Islamabad</strong> from verified, reputable developers. Call +92 302 8866000 for a free consultation on the best current instalment-based investment opportunities in your budget.</p>
+        `
+    },
+    {
+        id: 27,
+        slug: "5-marla-10-marla-plot-hilly-areas-islamabad-price-guide-2026",
+        title: "5 Marla & 10 Marla Plot in Hilly Areas Near Islamabad: Price Guide 2026",
+        date: "May 04, 2026",
+        author: "Market Analyst",
+        image: "assets/img/properties/property-1.jpg",
+        category: "Market Trends",
+        snippet: "Looking for a 5 Marla or 10 Marla plot in the hilly areas near Islamabad? Our 2026 price guide covers Pir Sohawa, Murree, Khanpur Haripur, and Abbottabad with current market rates.",
+        content: `
+            <p>When buyers search for plots in the hilly areas near Islamabad, the first questions are always about size and price: "How much does a <strong>5 Marla plot in Pir Sohawa</strong> cost?" and "Is a <strong>10 Marla plot in Murree</strong> affordable?" This complete 2026 market guide answers these questions with real, current price data across all major hill station locations near the capital.</p>
+
+            <h3>Understanding Marla and Kanal in Pakistani Real Estate</h3>
+            <p>For international buyers and newcomers: 1 Marla = 25.3 square metres. 20 Marla = 1 Kanal (approx 506 sq metres). Pakistani real estate is universally measured in Marla and Kanal, so understanding these units is essential before comparing prices.</p>
+
+            <h3>5 Marla Plot Prices — 2026 Comparison</h3>
+            <table style="width:100%; border-collapse:collapse; margin:20px 0;">
+                <tr style="background:#f0f4ff;">
+                    <th style="padding:12px; border:1px solid #ddd; text-align:left;">Location</th>
+                    <th style="padding:12px; border:1px solid #ddd;">5 Marla Plot Price</th>
+                    <th style="padding:12px; border:1px solid #ddd;">Notes</th>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Pir Sohawa (Monal Road)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 60-90 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">Premium location, high demand</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Pir Sohawa (surroundings)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 35-60 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">Cheap plots available off main road</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Murree (central)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 70-120 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">Limited supply, tourist demand</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Murree (Galliyat/Ayubia)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 40-70 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">Cheaper Murree alternatives</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Khanpur Haripur (city)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 25-50 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">Most affordable near Islamabad</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Abbottabad (Nawan Shehr)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 40-70 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">Central, practical location</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Abbottabad Cantt</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 80-150 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">Premium, highest security</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Islamabad (I-14/I-15)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 40-65 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">Cheapest CDA-approved</td>
+                </tr>
+            </table>
+
+            <h3>10 Marla Plot Prices — 2026 Comparison</h3>
+            <table style="width:100%; border-collapse:collapse; margin:20px 0;">
+                <tr style="background:#f0f4ff;">
+                    <th style="padding:12px; border:1px solid #ddd; text-align:left;">Location</th>
+                    <th style="padding:12px; border:1px solid #ddd;">10 Marla Plot Price</th>
+                    <th style="padding:12px; border:1px solid #ddd;">Appreciation Trend</th>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Pir Sohawa Road</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 1.2-1.8 crore</td>
+                    <td style="padding:10px; border:1px solid #ddd;">25-30% p.a.</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Murree (central/Bhurban)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 1.5-3 crore</td>
+                    <td style="padding:10px; border:1px solid #ddd;">15-20% p.a.</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Khanpur Haripur</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 45-90 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">20-25% p.a.</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Abbottabad (good society)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 70-1.8 crore</td>
+                    <td style="padding:10px; border:1px solid #ddd;">15-20% p.a.</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px; border:1px solid #ddd;"><strong>Islamabad (B-17)</strong></td>
+                    <td style="padding:10px; border:1px solid #ddd;">PKR 80-120 lakh</td>
+                    <td style="padding:10px; border:1px solid #ddd;">10-15% p.a.</td>
+                </tr>
+            </table>
+
+            <h3>Which Size is Right for You?</h3>
+            <p>A <strong>5 Marla plot</strong> is ideal if you are building a single-family home or want the cheapest entry into a premium location. A <strong>10 Marla plot</strong> gives you more flexibility for a larger home, garden, or even a small guest suite for rental income. In hilly areas where terrain limits what you can build anyway, a 5 Marla plot often makes more practical sense.</p>
+
+            <h3>1 Kanal Farmhouse Plots — Quick Reference</h3>
+            <p>1 Kanal farmhouse plots near Islamabad range from PKR 60 lakh (Khanpur/Havelian) to PKR 4 crore+ (Pir Sohawa Monal Road) depending on location and view. A <strong>cheap 1 Kanal farmhouse plot near Islamabad</strong> in the right location remains one of Pakistan's best real estate bets.</p>
+
+            <p>Contact SN Estate at +92 302 8866000 for current verified listings of 5 Marla, 10 Marla, and 1 Kanal plots across all locations.</p>
+        `
+    },
+    {
+        id: 26,
+        slug: "cheap-plot-for-sale-pir-sohawa-budget-buyers-guide-2026",
+        title: "Cheap Plot for Sale in Pir Sohawa: Budget Buyer's Guide 2026",
+        date: "May 04, 2026",
+        author: "Sardar Naseer",
+        image: "assets/img/properties/pir-sohawa.png",
+        category: "Plot Files & Land",
+        snippet: "Find a cheap plot for sale in Pir Sohawa without compromising on the mountain lifestyle. Our 2026 guide reveals the best affordable locations, price ranges, and buying tips for budget buyers.",
+        content: `
+            <p>Not every buyer can afford the premium Monal Road prices — and that is completely fine. There is a thriving market for <strong>cheap plots for sale in Pir Sohawa</strong> and its surrounding hilly areas that delivers the same mountain lifestyle, cool summers, and stunning views at a fraction of the headline price. This guide is specifically written for budget-conscious buyers who refuse to settle for less than mountains.</p>
+
+            <h3>Why "Cheap" Pir Sohawa Plots Still Win</h3>
+            <p>Even a <strong>cheap plot in Pir Sohawa</strong> is an extraordinarily rare asset. The Margalla Hills National Park boundary means new land cannot simply be created — supply is permanently capped. A plot that feels "cheap" today by current prices will look incredibly expensive in 5 years. Early buyers of properties in the Pir Sohawa corridor routinely report 3-5x returns within a decade.</p>
+
+            <h3>Where to Find the Cheapest Plots in Pir Sohawa</h3>
+
+            <h4>Village Plots on Side Roads off Pir Sohawa Main Road</h4>
+            <p>The main Pir Sohawa Road is premium-priced, but the smaller village roads branching off it — accessed via Bhara Kahu and other entry points — offer much more affordable land. These side-road plots may lack direct main road access, but they often have superior views and more privacy. Prices start from PKR 35-50 lakh for a 5 Marla plot.</p>
+
+            <h4>Approach Roads from Bhara Kahu</h4>
+            <p>Bhara Kahu itself acts as a springboard into the hilly areas. Properties on the Bhara Kahu-Pir Sohawa access roads offer good value. A <strong>cheap 5 Marla plot near Bhara Kahu</strong> can be found for PKR 25-40 lakh with growing infrastructure.</p>
+
+            <h4>Kahuta Road / Eastern Margalla Villages</h4>
+            <p>The eastern side of the Margalla Hills, accessed via Kahuta Road, has very affordable agricultural and residential plots in village settings. These are for patient investors who want maximum affordability with long-term Islamabad-proximity appreciation. Prices here can be as low as PKR 15-30 lakh per Marla of raw land.</p>
+
+            <h4>Plot Files in Upcoming Hilly Area Societies</h4>
+            <p>Several developing housing societies along the Pir Sohawa Road and surrounding areas offer <strong>cheap plot files</strong> as an early investment. These are the cheapest entry point — buy a file today and receive the physical plot upon possession. High risk, highest reward. SN Estate tracks these opportunities closely.</p>
+
+            <h3>How to Negotiate a Cheap Plot in Pir Sohawa</h3>
+            <ul>
+                <li><strong>Buy directly from original owners:</strong> Cutting out middle agents can save 10-20% of the price</li>
+                <li><strong>Target urgent sellers:</strong> Financial pressure on sellers often creates opportunities for below-market deals</li>
+                <li><strong>Consider corner plots carefully:</strong> Corner plots sometimes seem cheaper because of access challenges — assess properly before buying</li>
+                <li><strong>Look for plots without road frontage:</strong> These are cheaper but manageable if you plan to construct a private approach road</li>
+                <li><strong>Off-season buying:</strong> Summer (peak tourism season) inflates buyer interest and prices — buying in winter can give you leverage</li>
+            </ul>
+
+            <h3>What You Can Build on a Cheap Pir Sohawa Plot</h3>
+            <p>Even on a budget plot in Pir Sohawa, you can construct a beautiful 2-bedroom mountain cottage for PKR 60-90 lakh. A simple stone-and-timber finish looks stunning in the mountain environment and costs less than brick construction. Many buyers use such a cottage both as a personal retreat AND a weekend rental, generating income to offset the construction investment.</p>
+
+            <h3>Cheap Plot vs Saving More for an Expensive One</h3>
+            <p>If you are debating between buying a cheap plot now and waiting to save for a better location — our strong advice is to BUY NOW. The appreciation rate in the Pir Sohawa area means every month you wait, the "expensive" plot becomes even more expensive. Lock in a foothold in this market at any price point and trade up later.</p>
+
+            <p>SN Estate's office is on Pir Sohawa Road — we know every cheap plot, every motivated seller, and every hidden value opportunity in this market. Call us at +92 302 8866000 for a free guided site visit to the best current <strong>cheap plots for sale in Pir Sohawa</strong>.</p>
+        `
+    },
+    {
         id: 25,
         slug: "cheap-plot-for-sale-islamabad-affordable-locations-2026",
         title: "Cheap Plot for Sale in Islamabad: 7 Best Affordable Locations in 2026",
