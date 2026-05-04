@@ -1,5 +1,174 @@
 const blogPosts = [
     {
+        id: 33,
+        slug: "cheap-land-for-sale-khanpur-haripur-budget-guide-2026",
+        title: "Cheap Land for Sale in Khanpur Haripur: Budget Buyer's Guide 2026",
+        date: "May 04, 2026",
+        author: "Sardar Naseer",
+        image: "assets/img/properties/property-4.jpg",
+        category: "Plot Files & Land",
+        snippet: "Find the cheapest land for sale in Khanpur Haripur and near Khanpur Dam. Our 2026 guide covers cheap plots, cheap land, cheap farmhouse plots, and affordable property in Haripur district KPK.",
+        content: `
+            <p>The search for <strong>cheap land for sale in Khanpur Haripur</strong> is one of the fastest-growing property searches in northern Pakistan — and for very good reason. Haripur district sits just 40 km from Islamabad at the gateway of Khyber Pakhtunkhwa, yet its land prices are a fraction of what you would pay within the capital. Whether you are looking for <strong>cheap plots in Haripur city</strong>, <strong>cheap land near Khanpur Dam</strong>, or <strong>cheap farmhouse plots</strong> in the scenic surroundings, this guide covers every affordable option available in 2026.</p>
+
+            <h3>Why Khanpur Haripur Has the Cheapest Land Near Islamabad</h3>
+            <p>Compared to Pir Sohawa, Murree, and Abbottabad, Khanpur Haripur offers significantly <strong>cheaper land near Islamabad</strong> for three reasons: it is in KPK province (lower land taxes), it is still developing its real estate market (prices lag behind demand), and it lacks the "fame premium" of destinations like Murree. Smart investors know this and are quietly accumulating <strong>cheap land in Haripur</strong> before the market catches up.</p>
+
+            <h3>Cheap Plots for Sale in Haripur City</h3>
+            <p>Haripur city's residential zones offer some of the most affordable approved plots near Islamabad. A <strong>cheap 5 Marla plot in Haripur</strong> starts from PKR 22-30 lakh in established societies — that is less than half the price of a comparable plot in B-17 or I-14 Islamabad. Larger 10 Marla plots in approved Haripur schemes range from PKR 40-65 lakh. These are genuinely <strong>cheap residential plots with utility connections</strong> — not raw land in the middle of nowhere.</p>
+
+            <h3>Cheap Land for Sale Near Khanpur Dam</h3>
+            <p>The area around <strong>Khanpur Dam</strong> offers <strong>cheap land for sale</strong> in a stunning natural setting. Hillside plots overlooking the reservoir — the kind of land that will be called "prime" in 10 years — are available for PKR 40-80 lakh per Kanal right now. This is exceptional value for <strong>cheap farmhouse land near Islamabad</strong> with spectacular dam views. Waterfront plots are pricier (PKR 1-2 crore per Kanal) but still far cheaper than comparable waterfront land elsewhere.</p>
+
+            <h3>Cheap Commercial Land in Haripur</h3>
+            <p>Haripur's position between Islamabad and Abbottabad, combined with the Hattar Economic Zone, makes it a prime location for <strong>cheap commercial plots near Islamabad</strong>. Commercial land along the GT Road corridor and near the motorway interchange offers excellent value for businesses looking to serve both the Islamabad and Hazara markets. Prices start from PKR 60-80 lakh for well-located commercial plots.</p>
+
+            <h3>Cheap Agricultural Land in Haripur Valley</h3>
+            <p>The Haripur Valley's fertile agricultural land is available at very competitive per-Kanal prices for those interested in farming, orchards, or large farmhouse-style retreats. <strong>Cheap agricultural land in Haripur</strong> can start from PKR 15-25 lakh per Kanal in village areas — extraordinary value for buyers with a long-term vision.</p>
+
+            <h3>Complete Cheap Land Price Guide — Khanpur Haripur 2026</h3>
+            <table style="width:100%; border-collapse:collapse; margin:20px 0;">
+                <tr style="background:#f0f4ff;">
+                    <th style="padding:10px; border:1px solid #ddd; text-align:left;">Property Type</th>
+                    <th style="padding:10px; border:1px solid #ddd;">Cheapest Price</th>
+                    <th style="padding:10px; border:1px solid #ddd;">Location</th>
+                </tr>
+                <tr>
+                    <td style="padding:9px; border:1px solid #ddd;">5 Marla residential plot</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 22 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">Haripur city outskirts</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:9px; border:1px solid #ddd;">10 Marla residential plot</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 40 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">Haripur housing societies</td>
+                </tr>
+                <tr>
+                    <td style="padding:9px; border:1px solid #ddd;">1 Kanal farmhouse land</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 40 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">Hillside near Khanpur Dam</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:9px; border:1px solid #ddd;">Waterfront plot (near dam)</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 80 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">Khanpur Dam edge</td>
+                </tr>
+                <tr>
+                    <td style="padding:9px; border:1px solid #ddd;">Agricultural land</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 15 lakh/Kanal</td>
+                    <td style="padding:9px; border:1px solid #ddd;">Haripur valley villages</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:9px; border:1px solid #ddd;">Commercial plot</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 60 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">GT Road / Hattar area</td>
+                </tr>
+            </table>
+
+            <h3>Tips for Buying Cheap Land in Khanpur Haripur</h3>
+            <ul>
+                <li>Verify KPK land purchase eligibility if you are a non-KPK resident</li>
+                <li>For Haripur city plots, check HATA (Hazara Development Authority) approval status</li>
+                <li>For land near Khanpur Dam, confirm no flood zone or government reservation restrictions</li>
+                <li>Agricultural land conversion to residential use requires separate permissions — verify before buying</li>
+                <li>Always visit the site and check road access before paying</li>
+            </ul>
+
+            <p>SN Estate has an exclusive portfolio of <strong>cheap land and plots for sale in Khanpur Haripur</strong>. Call us at +92 302 8866000 for the latest verified listings and free property consultations.</p>
+        `
+    },
+    {
+        id: 32,
+        slug: "cheap-land-for-sale-pir-sohawa-khanpur-murree-abbottabad-islamabad-2026",
+        title: "Cheap Land for Sale in Pir Sohawa, Khanpur, Murree, Abbottabad & Islamabad: Full 2026 Guide",
+        date: "May 04, 2026",
+        author: "Sardar Naseer",
+        image: "assets/img/properties/pir-sohawa.png",
+        category: "Plot Files & Land",
+        snippet: "The ultimate guide to cheap land for sale across northern Pakistan. Find the cheapest land in Pir Sohawa, Khanpur Haripur, Khanpur Dam, Murree, Abbottabad, Haripur, and Islamabad — all in one place.",
+        content: `
+            <p>If you are searching for <strong>cheap land for sale</strong> anywhere in northern Pakistan — whether it is <strong>cheap land in Pir Sohawa</strong>, <strong>cheap land near Khanpur Dam</strong>, <strong>cheap land in Murree</strong>, <strong>cheap land in Abbottabad</strong>, or <strong>cheap land in Islamabad</strong> — this is the only guide you need. SN Estate covers all these markets from our office on Pir Sohawa Road, and we have compiled this comprehensive breakdown of the cheapest available land across every major location in 2026.</p>
+
+            <h3>Cheap Land for Sale in Pir Sohawa (Islamabad Hills)</h3>
+            <p><strong>Cheapest entry price:</strong> PKR 35 lakh for a 5 Marla plot in the surrounding village areas.</p>
+            <p>Pir Sohawa is the closest mountain escape to Islamabad — just 17 km from Zero Point. <strong>Cheap land in Pir Sohawa</strong> is still available in the side valleys and approach roads off the main Monal Road corridor. The main road itself has become expensive (PKR 40-90 lakh per 5 Marla) but the broader hilly area around Pir Sohawa offers <strong>cheap plots and land from PKR 35 lakh</strong> for buyers willing to go slightly off the beaten track. Bhara Kahu surroundings are the cheapest access point into the Pir Sohawa hilly area.</p>
+
+            <h3>Cheap Land for Sale in Khanpur Haripur</h3>
+            <p><strong>Cheapest entry price:</strong> PKR 22 lakh for a 5 Marla residential plot in Haripur city.</p>
+            <p><strong>Cheap land in Khanpur Haripur</strong> represents the best value-for-proximity to Islamabad of all these locations. Haripur city plots start at PKR 22-30 lakh for 5 Marla in approved societies — an extraordinary price for land just 40 km from the capital. Land in the broader Haripur district, including villages and agricultural zones, can be found for PKR 12-20 lakh per Kanal. This is the market for buyers who want cheap land near Islamabad without compromising on legality.</p>
+
+            <h3>Cheap Land for Sale near Khanpur Dam</h3>
+            <p><strong>Cheapest entry price:</strong> PKR 40 lakh per Kanal for hillside farmhouse land.</p>
+            <p><strong>Cheap land near Khanpur Dam</strong> is available on the hillsides surrounding the reservoir. While waterfront land commands higher prices, elevated plots with partial dam views offer excellent value at PKR 40-80 lakh per Kanal. This is cheap land with genuine tourism and rental income potential — as eco-tourism grows around Khanpur Dam, these plots are rapidly appreciating.</p>
+
+            <h3>Cheap Land for Sale in Murree</h3>
+            <p><strong>Cheapest entry price:</strong> PKR 40 lakh for a plot in the Galliyat towns (Ayubia, Dungagali).</p>
+            <p>Central Murree land is expensive, but <strong>cheap land for sale in Murree</strong> does exist if you look at the Galliyat towns — Ayubia, Dungagali, Thandiani, and Nathiagali. These areas offer <strong>cheap plots and land from PKR 40-70 lakh</strong> for a 5 Marla plot, versus PKR 70-120 lakh in central Murree. The lifestyle is identical — cool summers, pine forests, mountain views — at a 30-40% lower price. <strong>Cheap land in Nathiagali</strong> and <strong>cheap plots in Patriata</strong> are particularly worth exploring for budget buyers.</p>
+
+            <h3>Cheap Land for Sale in Abbottabad</h3>
+            <p><strong>Cheapest entry price:</strong> PKR 20 lakh for a 5 Marla plot in Havelian.</p>
+            <p><strong>Cheap land for sale in Abbottabad</strong> is most accessible in the Havelian area (25 km south of Abbottabad city), where 5 Marla residential plots start from PKR 20-35 lakh. In Abbottabad city itself, <strong>cheap land in outlying areas</strong> like Jhangi Syedan and village zones starts from PKR 35-50 lakh for 5 Marla. Even in central Abbottabad, <strong>cheap residential plots</strong> in decent societies are available from PKR 45-70 lakh — extraordinary value compared to Islamabad.</p>
+
+            <h3>Cheap Land for Sale in Islamabad</h3>
+            <p><strong>Cheapest entry price:</strong> PKR 20-25 lakh for raw land on the city periphery.</p>
+            <p><strong>Cheap land in Islamabad</strong> is most accessible in Zone 4 and Zone 5 (hilly areas), the I-14/I-15 sectors, and peripheral areas like Rawat and Koral. In the hilly areas along Pir Sohawa Road and Bhara Kahu, you can find <strong>cheap land near Islamabad</strong> from PKR 30-50 lakh for a 5 Marla plot. The cheapest CDA-approved land is in I-14 and I-15 sectors. Raw village land on the city periphery can be even cheaper but carries higher legal risk.</p>
+
+            <h3>Quick Comparison: Cheapest Land Across All Locations</h3>
+            <table style="width:100%; border-collapse:collapse; margin:20px 0;">
+                <tr style="background:#075E54; color:#fff;">
+                    <th style="padding:10px; border:1px solid #ddd; text-align:left;">Location</th>
+                    <th style="padding:10px; border:1px solid #ddd;">Cheapest 5 Marla Plot</th>
+                    <th style="padding:10px; border:1px solid #ddd;">Cheapest 1 Kanal Land</th>
+                </tr>
+                <tr>
+                    <td style="padding:9px; border:1px solid #ddd;"><strong>Khanpur Haripur (city)</strong></td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 22 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 60 lakh</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:9px; border:1px solid #ddd;"><strong>Havelian (near Abbottabad)</strong></td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 20 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 50 lakh</td>
+                </tr>
+                <tr>
+                    <td style="padding:9px; border:1px solid #ddd;"><strong>Galliyat / Ayubia (near Murree)</strong></td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 40 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 80 lakh</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:9px; border:1px solid #ddd;"><strong>Pir Sohawa surroundings</strong></td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 35 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 80 lakh</td>
+                </tr>
+                <tr>
+                    <td style="padding:9px; border:1px solid #ddd;"><strong>Abbottabad city outskirts</strong></td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 35 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 70 lakh</td>
+                </tr>
+                <tr style="background:#f9f9f9;">
+                    <td style="padding:9px; border:1px solid #ddd;"><strong>Islamabad (I-14/I-15)</strong></td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 40 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 90 lakh</td>
+                </tr>
+                <tr>
+                    <td style="padding:9px; border:1px solid #ddd;"><strong>Islamabad hilly areas</strong></td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 30 lakh</td>
+                    <td style="padding:9px; border:1px solid #ddd;">PKR 75 lakh</td>
+                </tr>
+            </table>
+
+            <h3>Key Advice for Buying Cheap Land in Any of These Locations</h3>
+            <ul>
+                <li><strong>Cheap does not mean unverified.</strong> Always check the Fard, Registry, and relevant authority approval (CDA, RDA, HATA) before paying anything.</li>
+                <li><strong>Visit in person.</strong> Many cheap land listings hide issues: steep terrain, flood zones, no road access, or proximity to government reserves.</li>
+                <li><strong>Understand province-specific rules.</strong> KPK land (Khanpur Haripur, Abbottabad) has different purchase rules than ICT (Islamabad) land. Non-KPK buyers should get legal advice first.</li>
+                <li><strong>Buy now, not later.</strong> All these markets are appreciating at 15-25% annually. The "cheap" land of today becomes the expensive land of tomorrow.</li>
+            </ul>
+
+            <p>SN Estate has verified cheap land listings across all these locations. Our office is on Pir Sohawa Road, Islamabad — call us at +92 302 8866000 or WhatsApp us for an immediate free consultation.</p>
+        `
+    },
+    {
         id: 31,
         slug: "cheap-property-near-islamabad-under-50-lakh-top-locations-2026",
         title: "Cheap Property Near Islamabad Under 50 Lakh: Top 8 Locations 2026",
