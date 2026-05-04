@@ -1,75 +1,230 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Core Pages -->
   <url>
     <loc>https://snestate.com/</loc>
-    <lastmod>2026-01-09</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://snestate.com/index.html</loc>
-    <lastmod>2026-01-09</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+
+  <!-- Property Location Pages -->
   <url>
     <loc>https://snestate.com/properties.html</loc>
-    <lastmod>2026-01-11</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://snestate.com/properties-pir-sohawa.html</loc>
-    <lastmod>2026-01-11</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://snestate.com/properties-khanpur.html</loc>
-    <lastmod>2026-01-11</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://snestate.com/properties-murree.html</loc>
-    <lastmod>2026-01-11</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://snestate.com/properties-abbottabad.html</loc>
-    <lastmod>2026-01-11</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.95</priority>
   </url>
+
+  <!-- Service & Info Pages -->
   <url>
     <loc>https://snestate.com/services.html</loc>
-    <lastmod>2026-01-09</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://snestate.com/about.html</loc>
-    <lastmod>2026-01-09</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://snestate.com/contact.html</loc>
-    <lastmod>2026-01-09</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
+
+  <!-- Blog Listing Page -->
   <url>
     <loc>https://snestate.com/blog.html</loc>
-    <lastmod>2026-01-09</lastmod>
+    <lastmod>2026-05-04</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- New SEO Blog Posts – High Priority -->
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=land-for-sale-pir-sohawa-complete-buyers-guide-2026</loc>
+    <lastmod>2026-04-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=plot-for-sale-khanpur-haripur-complete-guide-2026</loc>
+    <lastmod>2026-04-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=plot-for-sale-khanpur-dam-waterfront-property-guide</loc>
+    <lastmod>2026-04-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=house-for-sale-in-murree-top-areas-buying-guide-2026</loc>
+    <lastmod>2026-04-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=plot-for-sale-in-abbottabad-investment-guide-2026</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=house-for-sale-in-abbottabad-complete-guide-2026</loc>
+    <lastmod>2026-05-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=cheap-house-for-sale-islamabad-budget-homes-2026</loc>
+    <lastmod>2026-05-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=cheap-plot-for-sale-islamabad-affordable-locations-2026</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Existing Blog Posts -->
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=affordable-cheap-plots-hilly-area-islamabad-pir-sohawa</loc>
+    <lastmod>2026-04-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=living-in-cold-places-near-islamabad</loc>
+    <lastmod>2026-04-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=top-5-investment-opportunities-islamabad-2026</loc>
+    <lastmod>2026-01-09</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://snestate.com/blog-details.html</loc>
-    <lastmod>2026-01-09</lastmod>
+    <loc>https://snestate.com/blog-details.html?post=why-murree-is-perfect-summer-investment</loc>
+    <lastmod>2025-12-20</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=essential-tips-constructing-dream-home</loc>
+    <lastmod>2025-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=5-marla-vs-10-marla-plot-prices-rawalpindi</loc>
+    <lastmod>2025-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=rise-of-high-rise-apartments-gulberg-greens</loc>
+    <lastmod>2025-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=bahria-town-vs-dha-comparison</loc>
+    <lastmod>2025-09-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=commercial-plot-investment-risks-rewards</loc>
+    <lastmod>2025-09-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=verify-property-documents-pakistan</loc>
+    <lastmod>2025-08-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=capital-smart-city-future-tech-haven</loc>
+    <lastmod>2025-08-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=impact-ring-road-rawalpindi-real-estate</loc>
+    <lastmod>2025-07-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=buying-property-pakistan-overseas-guide</loc>
+    <lastmod>2025-06-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=park-view-city-luxury-nature</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=house-construction-costs-2026-breakdown</loc>
+    <lastmod>2025-05-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=blue-world-city-safe-invest</loc>
+    <lastmod>2025-05-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://snestate.com/blog-details.html?post=real-estate-taxes-pakistan-2026</loc>
+    <lastmod>2025-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
   </url>
 </urlset>

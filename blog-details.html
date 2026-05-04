@@ -5,9 +5,9 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-    <title>Blog Details | SN Estate Blog</title>
-    <meta name="description" content="Read expert insights on Pakistan's real estate market.">
-    <meta name="keywords" content="Real Estate, Islamabad, Property, Blog">
+    <title>Property Guides: Plot for Sale in Pir Sohawa, Murree, Abbottabad & Islamabad | SN Estate</title>
+    <meta name="description" content="In-depth property guides covering plot for sale in Pir Sohawa, land for sale in Pir Sohawa, plots near Khanpur Dam, house for sale in Murree, plots and houses in Abbottabad, and cheap plots in Islamabad. Expert real estate advice from SN Estate Pakistan.">
+    <meta name="keywords" content="plot for sale in pir sohawa, land for sale in pir sohawa, plot for sale khanpur dam, plot for sale khanpur haripur, house for sale in murree, plot for sale in murree, plot for sale in abbottabad, house for sale in abbottabad, cheap plot for sale in islamabad, cheap house for sale in islamabad, real estate pakistan, property guide islamabad, hilly area plot islamabad, farmhouse pir sohawa, bhurban property, nathiagali property">
     <link rel="canonical" href="https://snestate.com/blog-details.html">
 
     <!-- Open Graph / Facebook -->
@@ -333,9 +333,47 @@
                 // 1. Update Page Metadata
                 document.title = `${post.title} | SN Estate Blog`;
 
-                // SEO: Update Meta Description if it exists
+                // SEO: Update Meta Description
                 const metaDesc = document.querySelector('meta[name="description"]');
                 if (metaDesc) metaDesc.content = post.snippet;
+
+                // SEO: Update Open Graph tags
+                const ogTitle = document.querySelector('meta[property="og:title"]');
+                if (ogTitle) ogTitle.content = `${post.title} | SN Estate Blog`;
+                const ogDesc = document.querySelector('meta[property="og:description"]');
+                if (ogDesc) ogDesc.content = post.snippet;
+                const ogImage = document.querySelector('meta[property="og:image"]');
+                if (ogImage && post.image) ogImage.content = `https://snestate.com/${post.image}`;
+                const ogUrl = document.querySelector('meta[property="og:url"]');
+                if (ogUrl) ogUrl.content = `https://snestate.com/blog-details.html?post=${post.slug}`;
+
+                // SEO: Update Twitter tags
+                const twTitle = document.querySelector('meta[property="twitter:title"]');
+                if (twTitle) twTitle.content = `${post.title} | SN Estate Blog`;
+                const twDesc = document.querySelector('meta[property="twitter:description"]');
+                if (twDesc) twDesc.content = post.snippet;
+                const twImage = document.querySelector('meta[property="twitter:image"]');
+                if (twImage && post.image) twImage.content = `https://snestate.com/${post.image}`;
+
+                // SEO: Add JSON-LD BlogPosting schema
+                const ldScript = document.createElement('script');
+                ldScript.type = 'application/ld+json';
+                ldScript.textContent = JSON.stringify({
+                    "@context": "https://schema.org",
+                    "@type": "BlogPosting",
+                    "headline": post.title,
+                    "description": post.snippet,
+                    "image": `https://snestate.com/${post.image}`,
+                    "datePublished": post.date,
+                    "author": {"@type": "Person", "name": post.author},
+                    "publisher": {
+                        "@type": "Organization",
+                        "name": "SN Estate",
+                        "logo": {"@type": "ImageObject", "url": "https://snestate.com/assets/img/logo.png"}
+                    },
+                    "mainEntityOfPage": {"@type": "WebPage", "@id": `https://snestate.com/blog-details.html?post=${post.slug}`}
+                });
+                document.head.appendChild(ldScript);
 
                 pageHeroTitle.textContent = post.title;
                 breadcrumbTitle.textContent = post.title.length > 20 ? post.title.substring(0, 20) + '...' : post.title;
