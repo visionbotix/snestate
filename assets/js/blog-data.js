@@ -1,5 +1,63 @@
 const blogPosts = [
     {
+        id: 34,
+        slug: "100-kanal-land-for-sale-pir-sohawa-islamabad-8-5-crore",
+        title: "100 Kanal Land for Sale in Pir Sohawa for PKR 8.5 Crore: The Cheapest Way to Own Hill Land Near Islamabad",
+        date: "Sep 29, 2026",
+        author: "Sardar Naseer",
+        image: "assets/img/properties/100-kanal-land-for-sale-pir-sohawa-islamabad-green-hills.jpg",
+        category: "Plot Files & Land",
+        snippet: "A 100 Kanal (12.5 acre) block of green hill land in Pir Sohawa is available for PKR 8.5 Crore (negotiable) — about 8.5 lakh per kanal. Here is why buying land in bulk is the cheapest route into Islamabad's hills, and how it compares with Khanpur, Haripur and Murree.",
+        content: `
+            <p>Most people searching for <strong>cheap land for sale near Islamabad</strong> look at small plots — 5 Marla, 10 Marla, maybe 1 Kanal. But in the hills, the cheapest land per kanal is almost always found in <strong>large blocks</strong>. SN Estate has just listed exactly that: <strong>100 Kanal land for sale in Pir Sohawa, Islamabad for PKR 8.5 Crore (negotiable)</strong>. That works out to roughly <strong>PKR 8.5 lakh per kanal</strong> — or PKR 42,500 per marla.</p>
+
+            <p><a href="100-kanal-land-for-sale-pir-sohawa.html"><strong>View the full 100 Kanal Pir Sohawa listing with photos →</strong></a></p>
+
+            <h3>The Numbers: Bulk Land vs Small Plots</h3>
+            <p>In our <a href="blog-details.html?post=land-for-sale-pir-sohawa-complete-buyers-guide-2026">Pir Sohawa land price guide</a>, a 1 Kanal farmhouse plot is listed at PKR 1.5 – 4 crore. This 100 Kanal block costs PKR 8.5 crore in total. In other words, you get <strong>100 kanal for the price of a few small plots</strong>. The trade-off is that the land is raw, natural hill land — you do the planning, levelling and development yourself. For the right buyer, that is exactly the opportunity.</p>
+            <ul>
+                <li><strong>Total size:</strong> 100 Kanal = 2,000 Marla = 12.5 acres</li>
+                <li><strong>Total demand:</strong> PKR 8.5 Crore — negotiable for serious buyers</li>
+                <li><strong>Per kanal:</strong> ≈ PKR 8.5 lakh</li>
+                <li><strong>Per marla:</strong> ≈ PKR 42,500</li>
+            </ul>
+
+            <h3>What the Land Looks Like</h3>
+            <p>The parcel is open, green grassland on a hillside, with scattered rock outcrops and wide views over a village valley, pine-topped ridges and the Margalla mountains beyond. There is an easy access road, and the setting is quiet and natural — the kind of place people drive up to Pir Sohawa to enjoy on weekends.</p>
+
+            <h3>Who Should Buy 100 Kanal in Pir Sohawa?</h3>
+            <ul>
+                <li><strong>Farmhouse developers</strong> — plan a gated farmhouse scheme close to Islamabad</li>
+                <li><strong>Resort and hotel investors</strong> — tourism around Monal and Pir Sohawa keeps growing</li>
+                <li><strong>Residential developers</strong> — a residential project with valley views</li>
+                <li><strong>Overseas Pakistanis</strong> — a hill-station estate within reach of the capital</li>
+                <li><strong>Partners and families</strong> — pool funds to buy at the bulk price and share the land</li>
+                <li><strong>Land bankers</strong> — hold long-term in an area where large parcels are becoming rare</li>
+            </ul>
+
+            <h3>Pir Sohawa vs Khanpur, Haripur and Murree</h3>
+            <p>Pir Sohawa sits on top of the Margalla Hills, on the road that runs from Islamabad past Monal and over the ridge towards Makhniyal, <strong>Khanpur</strong> and <strong>Haripur</strong>. That gives buyers a useful comparison:</p>
+            <ul>
+                <li><strong>vs Khanpur &amp; Haripur:</strong> land on the KPK side is often cheaper per kanal, but it is further from Islamabad. Pir Sohawa gives you Islamabad proximity at a bulk price. See our <a href="blog-details.html?post=cheap-land-for-sale-khanpur-haripur-budget-guide-2026">Khanpur Haripur cheap land guide</a> to compare.</li>
+                <li><strong>vs Murree:</strong> Murree has the name, but also the crowds and the premium. Pir Sohawa offers the same cool hill climate much closer to the city. Read <a href="blog-details.html?post=murree-vs-abbottabad-vs-pir-sohawa-best-property-investment-2026">Murree vs Abbottabad vs Pir Sohawa</a>.</li>
+                <li><strong>vs Islamabad sectors:</strong> 8.5 lakh will not even buy a marla in most sectors — here it buys a full kanal of hill land.</li>
+            </ul>
+
+            <h3>Looking for a Cheap House for Sale Near Islamabad?</h3>
+            <p>Ready-built houses in the hills carry a big premium. Many of our clients get far better value by buying land at a low per-kanal price and building their own cottage or farmhouse. With 100 kanal, a group of families or a developer can build several homes and still keep open green space and views.</p>
+
+            <h3>Checks Before You Buy</h3>
+            <ul>
+                <li>Visit the site with us and walk the boundaries in person</li>
+                <li>Check the Fard (revenue record), ownership and mutation history</li>
+                <li>Confirm the land's status with the relevant authorities before any payment</li>
+                <li>Have a property lawyer review everything — see <a href="blog-details.html?post=verify-property-documents-pakistan">how to verify property documents in Pakistan</a></li>
+            </ul>
+
+            <p>SN Estate's office is on Monal Pir Sohawa Road near Dino Valley, so we can show you this land in person. Call or WhatsApp <strong>+92 302 8866000</strong> to discuss the price, see the documents and book a site visit, or open the <a href="100-kanal-land-for-sale-pir-sohawa.html">100 Kanal land for sale in Pir Sohawa</a> listing. You can also browse all <a href="properties-pir-sohawa.html">plots and land for sale in Pir Sohawa</a>.</p>
+        `
+    },
+    {
         id: 33,
         slug: "cheap-land-for-sale-khanpur-haripur-budget-guide-2026",
         title: "Cheap Land for Sale in Khanpur Haripur: Budget Buyer's Guide 2026",
@@ -75,6 +133,11 @@ const blogPosts = [
             </ul>
 
             <p>SN Estate has an exclusive portfolio of <strong>cheap land and plots for sale in Khanpur Haripur</strong>. Call us at +92 302 8866000 for the latest verified listings and free property consultations.</p>
+
+            <div class="post-callout">
+                <span class="post-callout-label"><i class="bi bi-star-fill"></i> Featured Listing</span>
+                <p><a href="100-kanal-land-for-sale-pir-sohawa.html"><strong>100 Kanal Land for Sale in Pir Sohawa</strong></a> — PKR 8.5 Crore (negotiable), about 8.5 lakh per kanal. Just over the Margalla ridge from Khanpur — compare it with Haripur prices before you buy.</p>
+            </div>
         `
     },
     {
@@ -83,7 +146,7 @@ const blogPosts = [
         title: "Cheap Land for Sale in Pir Sohawa, Khanpur, Murree, Abbottabad & Islamabad: Full 2026 Guide",
         date: "May 04, 2026",
         author: "Sardar Naseer",
-        image: "assets/img/properties/pir-sohawa.png",
+        image: "assets/img/properties/pir-sohawa.jpg",
         category: "Plot Files & Land",
         snippet: "The ultimate guide to cheap land for sale across northern Pakistan. Find the cheapest land in Pir Sohawa, Khanpur Haripur, Khanpur Dam, Murree, Abbottabad, Haripur, and Islamabad — all in one place.",
         content: `
@@ -166,6 +229,11 @@ const blogPosts = [
             </ul>
 
             <p>SN Estate has verified cheap land listings across all these locations. Our office is on Pir Sohawa Road, Islamabad — call us at +92 302 8866000 or WhatsApp us for an immediate free consultation.</p>
+
+            <div class="post-callout">
+                <span class="post-callout-label"><i class="bi bi-star-fill"></i> Featured Listing</span>
+                <p><a href="100-kanal-land-for-sale-pir-sohawa.html"><strong>100 Kanal Land for Sale in Pir Sohawa</strong></a> — PKR 8.5 Crore (negotiable), about 8.5 lakh per kanal. Bulk hill land close to Islamabad at a fraction of small-plot prices.</p>
+            </div>
         `
     },
     {
@@ -299,6 +367,11 @@ const blogPosts = [
             </table>
 
             <p>Whatever your choice, SN Estate has verified listings across all three locations. Call us at +92 302 8866000 — we will help you find the right property at the right price.</p>
+
+            <div class="post-callout">
+                <span class="post-callout-label"><i class="bi bi-star-fill"></i> Featured Listing</span>
+                <p><a href="100-kanal-land-for-sale-pir-sohawa.html"><strong>100 Kanal Land for Sale in Pir Sohawa</strong></a> — PKR 8.5 Crore (negotiable), about 8.5 lakh per kanal. Hill-station land without the Murree premium, much closer to Islamabad.</p>
+            </div>
         `
     },
     {
@@ -307,7 +380,7 @@ const blogPosts = [
         title: "Cheap Farmhouse for Sale Near Islamabad: Pir Sohawa, Khanpur & Murree 2026",
         date: "May 04, 2026",
         author: "SN Team",
-        image: "assets/img/properties/pir-sohawa.png",
+        image: "assets/img/properties/pir-sohawa.jpg",
         category: "Residential Real Estate",
         snippet: "Looking for a cheap farmhouse for sale near Islamabad? Explore affordable farmhouse plots and built farmhouses in Pir Sohawa, Khanpur Dam, Murree, and the Galliyat region.",
         content: `
@@ -341,6 +414,11 @@ const blogPosts = [
             <p>In Pakistan, agricultural land classified as farmhouse land has historically attracted lower stamp duty and CVT compared to residential plots. Always verify the land classification with your lawyer, as this can significantly reduce your total acquisition cost.</p>
 
             <p>Contact SN Estate at +92 302 8866000 for our current portfolio of cheap farmhouse plots and built farmhouses near Islamabad, Pir Sohawa, Khanpur Dam, and across the region.</p>
+
+            <div class="post-callout">
+                <span class="post-callout-label"><i class="bi bi-star-fill"></i> Featured Listing</span>
+                <p><a href="100-kanal-land-for-sale-pir-sohawa.html"><strong>100 Kanal Land for Sale in Pir Sohawa</strong></a> — PKR 8.5 Crore (negotiable), about 8.5 lakh per kanal. Room for a full farmhouse project with valley views, 30–40 minutes from Islamabad.</p>
+            </div>
         `
     },
     {
@@ -510,7 +588,7 @@ const blogPosts = [
         title: "Cheap Plot for Sale in Pir Sohawa: Budget Buyer's Guide 2026",
         date: "May 04, 2026",
         author: "Sardar Naseer",
-        image: "assets/img/properties/pir-sohawa.png",
+        image: "assets/img/properties/pir-sohawa.jpg",
         category: "Plot Files & Land",
         snippet: "Find a cheap plot for sale in Pir Sohawa without compromising on the mountain lifestyle. Our 2026 guide reveals the best affordable locations, price ranges, and buying tips for budget buyers.",
         content: `
@@ -549,6 +627,11 @@ const blogPosts = [
             <p>If you are debating between buying a cheap plot now and waiting to save for a better location — our strong advice is to BUY NOW. The appreciation rate in the Pir Sohawa area means every month you wait, the "expensive" plot becomes even more expensive. Lock in a foothold in this market at any price point and trade up later.</p>
 
             <p>SN Estate's office is on Pir Sohawa Road — we know every cheap plot, every motivated seller, and every hidden value opportunity in this market. Call us at +92 302 8866000 for a free guided site visit to the best current <strong>cheap plots for sale in Pir Sohawa</strong>.</p>
+
+            <div class="post-callout">
+                <span class="post-callout-label"><i class="bi bi-star-fill"></i> Featured Listing</span>
+                <p><a href="100-kanal-land-for-sale-pir-sohawa.html"><strong>100 Kanal Land for Sale in Pir Sohawa</strong></a> — PKR 8.5 Crore (negotiable), about 8.5 lakh per kanal. Pooling funds with family or partners? Buying in bulk is the cheapest per-kanal way into Pir Sohawa.</p>
+            </div>
         `
     },
     {
@@ -867,7 +950,7 @@ const blogPosts = [
         title: "Land for Sale in Pir Sohawa: The Ultimate Buyer's Guide 2026",
         date: "Apr 27, 2026",
         author: "Sardar Naseer",
-        image: "assets/img/properties/pir-sohawa.png",
+        image: "assets/img/properties/pir-sohawa.jpg",
         category: "Plot Files & Land",
         snippet: "Looking for land for sale in Pir Sohawa? Our complete 2026 guide covers plot prices, best locations, investment potential, and legal tips for buying land in Islamabad's premier hill station.",
         content: `
@@ -917,6 +1000,11 @@ const blogPosts = [
             <p>SN Estate's office is located directly on Pir Sohawa Road, near Dino Valley — we are not a remote agency guessing at local prices. We live and breathe this market every day. Our team has facilitated dozens of successful land transactions in Pir Sohawa and can guide you through every step — from finding the right plot to completing the legal transfer.</p>
 
             <p>Call us at +92 302 8866000 or WhatsApp us for the latest <strong>land for sale in Pir Sohawa</strong> listings. We offer free property consultations and guided site visits.</p>
+
+            <div class="post-callout">
+                <span class="post-callout-label"><i class="bi bi-star-fill"></i> Featured Listing</span>
+                <p><a href="100-kanal-land-for-sale-pir-sohawa.html"><strong>100 Kanal Land for Sale in Pir Sohawa</strong></a> — PKR 8.5 Crore (negotiable), about 8.5 lakh per kanal. A rare large block with mountain views — ideal for a farmhouse scheme, resort or hotel.</p>
+            </div>
         `
     },
     {
@@ -925,7 +1013,7 @@ const blogPosts = [
         title: "Affordable Cheap Plots in the Hilly Areas of Islamabad: The Pir Sohawa Guide",
         date: "Apr 08, 2026",
         author: "Investment Guru",
-        image: "assets/img/properties/pir-sohawa.png",
+        image: "assets/img/properties/pir-sohawa.jpg",
         category: "Plot Files & Land",
         snippet: "Looking for plots for sale in Pir Sohawa? Discover cheap plots and land for sale in Pir Sohawa and the surrounding hilly areas of Islamabad.",
         content: `
@@ -934,6 +1022,11 @@ const blogPosts = [
             <p>Searching for <strong>plots for sale in Pir Sohawa</strong> has become incredibly popular. The demand for a "plot house" in these locations has surged because they offer a perfect escape from the city's heat while keeping you close to the capital's modern amenities. Whether you want to build a summer retreat or a permanent home, investing here provides an unparalleled lifestyle.</p>
             <h3>Finding Cheap Plots</h3>
             <p>Contrary to popular belief, you can still find cheap plots in the hilly area of Islamabad if you know where to look. When looking for <strong>land for sale in Pir Sohawa</strong>, exploring the surrounding valleys and newly developing projects can yield incredible value for money. Secure your piece of the mountains today before prices soar!</p>
+
+            <div class="post-callout">
+                <span class="post-callout-label"><i class="bi bi-star-fill"></i> Featured Listing</span>
+                <p><a href="100-kanal-land-for-sale-pir-sohawa.html"><strong>100 Kanal Land for Sale in Pir Sohawa</strong></a> — PKR 8.5 Crore (negotiable), about 8.5 lakh per kanal. Buying in bulk is the cheapest per-kanal way to own land in the hills of Islamabad.</p>
+            </div>
         `
     },
     {
@@ -942,7 +1035,7 @@ const blogPosts = [
         title: "Living in Cold Places near Islamabad: Real Estate in the Mountains",
         date: "Apr 07, 2026",
         author: "Sardar Naseer",
-        image: "assets/img/properties/hilly-house.png",
+        image: "assets/img/properties/hilly-house.jpg",
         category: "Residential Real Estate",
         snippet: "A comprehensive look at the benefits of buying property in cold places around Islamabad, including plots for sale in Pir Sohawa and surrounding areas.",
         content: `

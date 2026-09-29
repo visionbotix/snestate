@@ -91,7 +91,7 @@
         <h1 class="sitename">SN<span>Estate</span></h1>
       </a> -->
       <a href="index.html" class="logo d-flex align-items-center">
-        <img src="assets/img/logo.png" alt="Logo" class="navbar-logo">
+        <img src="assets/img/logo.png" alt="SN Estate logo" class="navbar-logo">
       </a>
 
       <nav id="navmenu" class="navmenu">
@@ -178,36 +178,64 @@
           </div>
 
           <div class="col-lg-8">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up"
-              data-aos-delay="200">
+            <form id="enquiry-form" class="php-email-form" data-aos="fade-up" data-aos-delay="200" novalidate>
               <div class="row gy-4">
 
                 <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  <label for="enq-name" class="visually-hidden">Your Name</label>
+                  <input type="text" id="enq-name" name="name" class="form-control" placeholder="Your Name" required>
                 </div>
 
-                <div class="col-md-6 ">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                <div class="col-md-6">
+                  <label for="enq-phone" class="visually-hidden">Phone / WhatsApp</label>
+                  <input type="tel" id="enq-phone" name="phone" class="form-control" placeholder="Phone / WhatsApp Number" required>
                 </div>
 
                 <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                  <label for="enq-interest" class="visually-hidden">I am interested in</label>
+                  <select id="enq-interest" name="interest" class="form-select form-control">
+                    <option>Buying a plot or land</option>
+                    <option>100 Kanal land in Pir Sohawa (PKR 8.5 Crore)</option>
+                    <option>Buying a house</option>
+                    <option>Selling my property</option>
+                    <option>Construction services</option>
+                    <option>Property consultation</option>
+                  </select>
                 </div>
 
                 <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                  <label for="enq-message" class="visually-hidden">Message</label>
+                  <textarea id="enq-message" class="form-control" name="message" rows="5"
+                    placeholder="Location, budget, size — anything that helps us find the right property"></textarea>
                 </div>
 
                 <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                  <button type="submit">Send Message</button>
+                  <div class="error-message" id="enq-error" role="alert"></div>
+                  <button type="submit"><i class="bi bi-whatsapp"></i> Send on WhatsApp</button>
+                  <p class="small text-muted mt-3 mb-0">Your message opens in WhatsApp, ready to send to SN Estate
+                    (+92 302 8866000). Prefer email? Write to <a href="mailto:info@snestate.com">info@snestate.com</a>.</p>
                 </div>
 
               </div>
             </form>
+            <script>
+              // The site is static (GitHub Pages), so enquiries are handed to WhatsApp instead of a PHP mailer.
+              document.getElementById('enquiry-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                var f = this.elements, err = document.getElementById('enq-error');
+                var name = f['name'].value.trim(), phone = f['phone'].value.trim();
+                if (!name || !phone) {
+                  err.textContent = 'Please enter your name and phone number.';
+                  err.style.display = 'block';
+                  return;
+                }
+                err.style.display = 'none';
+                var text = 'Hello SN Estate,\n\nName: ' + name + '\nPhone: ' + phone +
+                  '\nInterested in: ' + f['interest'].value +
+                  (f['message'].value.trim() ? '\nMessage: ' + f['message'].value.trim() : '');
+                window.open('https://wa.me/923028866000?text=' + encodeURIComponent(text), '_blank', 'noopener');
+              });
+            </script>
           </div><!-- End Contact Form -->
 
         </div>
@@ -238,8 +266,8 @@
           <div>
             <h4>Contact</h4>
             <p>
-              <strong>Phone:</strong> <span>+92 302 8866000</span><br>
-              <strong>Email:</strong> <span>info@snestate.com</span><br>
+              <strong>Phone:</strong> <span><a href="tel:+923028866000">+92 302 8866000</a></span><br>
+              <strong>Email:</strong> <span><a href="mailto:info@snestate.com">info@snestate.com</a></span><br>
             </p>
           </div>
         </div>
@@ -301,8 +329,7 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
 
