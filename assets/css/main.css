@@ -14,18 +14,18 @@
 :root {
   --default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   --heading-font: "Raleway", sans-serif;
-  --nav-font: "Poppins", sans-serif;
+  --nav-font: "Roboto", sans-serif;
 }
 
 /* Global Colors - The following color variables are used throughout the website. Updating them here will change the color scheme of the entire website */
 :root {
   --background-color: #ffffff;
   /* Background color for the entire website, including individual sections */
-  --default-color: #444444;
+  --default-color: #3d4a5c;
   /* Default color used for the majority of the text content across the entire website */
-  --heading-color: #1b1b1b;
+  --heading-color: #0b2545;
   /* Color for headings, subheadings and title throughout the website */
-  --accent-color: #2eca6a;
+  --accent-color: #0150A0;
   /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
   --surface-color: #ffffff;
   /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
@@ -35,29 +35,29 @@
 
 /* Nav Menu Colors - The following color variables are used specifically for the navigation menu. They are separate from the global colors to allow for more customization options */
 :root {
-  --nav-color: #444444;
+  --nav-color: #24364d;
   /* The default color of the main navmenu links */
-  --nav-hover-color: #000000;
+  --nav-hover-color: #0150A0;
   /* Applied to main navmenu links when they are hovered over or active */
   --nav-mobile-background-color: #ffffff;
   /* Used as the background color for mobile navigation menu */
   --nav-dropdown-background-color: #ffffff;
   /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
-  --nav-dropdown-color: #444444;
+  --nav-dropdown-color: #24364d;
   /* Used for navigation links of the dropdown items in the navigation menu. */
-  --nav-dropdown-hover-color: #2eca6a;
+  --nav-dropdown-hover-color: #0150A0;
   /* Similar to --nav-hover-color, this color is applied to dropdown navigation links when they are hovered over. */
 }
 
 /* Color Presets - These classes override global colors when applied to any section or element, providing reuse of the sam color scheme. */
 
 .light-background {
-  --background-color: #f9f9f9;
+  --background-color: #f3f7fb;
   --surface-color: #ffffff;
 }
 
 .dark-background {
-  --background-color: #060606;
+  --background-color: #05264d;
   --default-color: #ffffff;
   --heading-color: #ffffff;
   --surface-color: #252525;
@@ -2350,7 +2350,7 @@ section,
 # Featured Listing (property details page, homepage, popup)
 --------------------------------------------------------------*/
 :root {
-  --listing-price-color: #1a9e4f;
+  --listing-price-color: #0150A0;
   --listing-hot-color: #e8491d;
   --listing-wa-color: #25D366;
 }
@@ -2940,4 +2940,852 @@ section,
   border: 1px solid #f6c9ad;
   padding: 3px 10px;
   border-radius: 30px;
+}
+
+/*==============================================================
+# SN Estate brand layer (December 2026)
+# Royal blue #0150A0 and lime #9DBF13 come from the company logo.
+# Lime is only used on dark blue, or behind dark text: it is too
+# light to read as text on white.
+==============================================================*/
+:root {
+  --sn-navy: #05264d;
+  --sn-blue: #0150A0;
+  --sn-lime: #9DBF13;
+  --sn-lime-light: #c9e25a;
+  --sn-line: #dbe5f0;
+}
+
+body {
+  line-height: 1.65;
+}
+
+/* Raleway defaults to old-style figures, which makes prices and phone numbers look uneven */
+h1, h2, h3, h4, h5, h6,
+.listing-price {
+  font-feature-settings: "lnum" 1;
+  font-variant-numeric: lining-nums;
+  text-wrap: balance;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+.mobile-nav-toggle:focus-visible {
+  outline: 3px solid var(--sn-lime);
+  outline-offset: 3px;
+}
+
+/* ---------- header ---------- */
+.header {
+  height: 88px;
+  line-height: normal;
+  padding: 0;
+  box-shadow: 0 1px 0 var(--sn-line);
+}
+
+.scrolled .header {
+  box-shadow: 0 6px 24px rgba(5, 38, 77, 0.12);
+}
+
+.header .logo {
+  padding: 0;
+}
+
+.header .logo img.navbar-logo {
+  height: 68px;
+  max-height: 68px;
+  width: auto;
+  margin: 0;
+}
+
+.header-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  margin-right: 18px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: var(--sn-blue);
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.header-call:hover {
+  background: var(--sn-navy);
+  color: #fff;
+}
+
+.nav-urdu {
+  font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", "Geeza Pro", serif !important;
+}
+
+.mobile-nav-toggle {
+  cursor: pointer;
+}
+
+@media (min-width: 1200px) {
+  .header-call {
+    margin: 0 0 0 22px;
+  }
+
+  .navmenu {
+    margin-left: auto;
+  }
+
+  .navmenu > ul > li {
+    padding: 15px 12px;
+  }
+
+  .navmenu .dropdown ul {
+    border-top: 3px solid var(--sn-lime);
+    border-radius: 0 0 8px 8px;
+  }
+
+  .navmenu .dropdown ul li {
+    min-width: 270px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .mobile-nav-active .navmenu > ul {
+    inset: 70px 20px auto 20px;
+    max-height: calc(100vh - 100px);
+  }
+
+  .mobile-nav-active .navmenu {
+    background: rgba(5, 38, 77, 0.88);
+  }
+
+  .navmenu a,
+  .navmenu a:focus {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: 74px;
+  }
+
+  .header .logo img.navbar-logo {
+    height: 56px;
+  }
+}
+
+@media (max-width: 400px) {
+  .header-call span {
+    display: none;
+  }
+
+  .header-call {
+    padding: 10px 13px;
+  }
+}
+
+/* ---------- home hero ---------- */
+.home-hero {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  background: var(--sn-navy);
+  color: #fff;
+}
+
+.home-hero .hero-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% 60%;
+}
+
+.home-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(5, 38, 77, 0.95) 0%, rgba(5, 38, 77, 0.86) 38%, rgba(5, 38, 77, 0.34) 72%, rgba(5, 38, 77, 0.12) 100%);
+}
+
+.home-hero .container {
+  position: relative;
+  z-index: 2;
+  min-height: min(86vh, 780px);
+  padding-top: 150px;
+  padding-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-company {
+  color: var(--sn-lime-light);
+  font-weight: 700;
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+
+.home-hero h1 {
+  color: #fff;
+  font-size: clamp(2.1rem, 4.6vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.12;
+  max-width: 17ch;
+  margin-bottom: 20px;
+}
+
+.hero-lead {
+  max-width: 54ch;
+  font-size: 1.12rem;
+  color: #e6eef8;
+  margin-bottom: 30px;
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-sn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 26px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.btn-sn-lime {
+  background: var(--sn-lime);
+  color: var(--sn-navy);
+}
+
+.btn-sn-lime:hover {
+  background: var(--sn-lime-light);
+  color: var(--sn-navy);
+}
+
+.btn-sn-ghost {
+  border-color: rgba(255, 255, 255, 0.65);
+  color: #fff;
+}
+
+.btn-sn-ghost:hover {
+  background: #fff;
+  color: var(--sn-navy);
+}
+
+.btn-sn-blue {
+  background: var(--sn-blue);
+  color: #fff;
+}
+
+.btn-sn-blue:hover {
+  background: var(--sn-navy);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .home-hero::after {
+    background: linear-gradient(180deg, rgba(5, 38, 77, 0.78) 0%, rgba(5, 38, 77, 0.9) 60%, rgba(5, 38, 77, 0.95) 100%);
+  }
+
+  .home-hero .container {
+    min-height: 0;
+    padding-top: 122px;
+    padding-bottom: 56px;
+  }
+
+  .btn-row .btn-sn {
+    flex: 1 1 100%;
+  }
+}
+
+/* ---------- proof strip under the hero ---------- */
+.proof-strip {
+  background: var(--sn-blue);
+  color: #fff;
+  padding: 0;
+}
+
+.proof-strip ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.proof-strip li {
+  padding: 22px 20px;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 15px;
+  color: #dbe8f6;
+}
+
+.proof-strip li:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.proof-strip strong {
+  display: block;
+  color: #fff;
+  font-size: 17px;
+}
+
+.proof-strip a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 991px) {
+  .proof-strip ul {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .proof-strip li,
+  .proof-strip li:first-child {
+    border-left: 0;
+    padding: 14px 10px 14px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .proof-strip ul {
+    grid-template-columns: 1fr;
+    padding: 10px 0;
+  }
+
+  .proof-strip li,
+  .proof-strip li:first-child {
+    padding: 8px 0;
+  }
+}
+
+/* ---------- inner page banner ---------- */
+.page-title .heading {
+  padding: 168px 0 76px;
+  border-top: 0;
+  background: linear-gradient(rgba(5, 38, 77, 0.8), rgba(5, 38, 77, 0.74)), url("../img/banners/page-banner-green-hills.webp") center / cover no-repeat var(--sn-navy);
+  color: #e6eef8;
+}
+
+.page-title.banner-valley .heading {
+  background-image: linear-gradient(rgba(5, 38, 77, 0.8), rgba(5, 38, 77, 0.74)), url("../img/banners/page-banner-valley-road.webp");
+}
+
+.page-title .heading h1 {
+  color: #fff;
+  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.18;
+  margin-bottom: 16px;
+}
+
+.page-title .heading p {
+  font-size: 1.06rem;
+}
+
+.page-title .heading a {
+  color: var(--sn-lime-light);
+}
+
+.page-title nav {
+  background: #f3f7fb;
+  border-bottom: 1px solid var(--sn-line);
+  padding: 14px 0;
+}
+
+.page-title nav ol {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .page-title .heading {
+    padding: 116px 0 48px;
+  }
+}
+
+/* ---------- sections ---------- */
+section,
+.section {
+  padding: 76px 0;
+}
+
+.section-title {
+  padding-bottom: 42px;
+}
+
+.section-title h2,
+.section-head h2 {
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.section-title p {
+  max-width: 64ch;
+  margin-inline: auto;
+}
+
+.section-head {
+  max-width: 68ch;
+  margin-bottom: 36px;
+}
+
+.section-head p {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+
+  section,
+  .section {
+    padding: 54px 0;
+  }
+}
+
+.prose {
+  max-width: 72ch;
+}
+
+.prose h2 {
+  font-weight: 800;
+  font-size: clamp(1.5rem, 2.6vw, 1.95rem);
+  margin: 0 0 16px;
+}
+
+.prose h3 {
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin: 28px 0 10px;
+}
+
+.prose li {
+  margin-bottom: 8px;
+}
+
+/* ---------- company facts ---------- */
+.fact-table {
+  width: 100%;
+  margin: 0;
+  border-top: 3px solid var(--sn-lime);
+  background: #fff;
+}
+
+.fact-table th,
+.fact-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--sn-line);
+  vertical-align: top;
+  text-align: start;
+}
+
+.fact-table th {
+  width: 36%;
+  color: var(--heading-color);
+  font-weight: 700;
+}
+
+.fact-table td {
+  overflow-wrap: anywhere;
+}
+
+/* ---------- areas ---------- */
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.area-card {
+  display: flex;
+  flex-direction: column;
+  padding: 26px 24px;
+  background: #fff;
+  border: 1px solid var(--sn-line);
+  border-radius: 10px;
+  color: var(--default-color);
+  position: relative;
+}
+
+.area-card h3 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.area-card h3 a {
+  color: var(--heading-color);
+}
+
+.area-card p {
+  margin-bottom: 16px;
+}
+
+.area-card .area-more {
+  margin-top: auto;
+  color: var(--sn-blue);
+  font-weight: 700;
+}
+
+.area-card:hover {
+  border-color: var(--sn-blue);
+  box-shadow: 0 10px 28px rgba(5, 38, 77, 0.1);
+}
+
+.area-card.area-lead {
+  grid-column: span 2;
+  background: var(--sn-navy);
+  border-color: var(--sn-navy);
+  color: #dbe8f6;
+}
+
+.area-card.area-lead h3 {
+  font-size: 1.7rem;
+}
+
+.area-card.area-lead h3 a {
+  color: #fff;
+}
+
+.area-card.area-lead .area-more {
+  color: var(--sn-lime-light);
+}
+
+@media (max-width: 991px) {
+  .area-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .area-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .area-card.area-lead {
+    grid-column: auto;
+  }
+}
+
+/* ---------- services ---------- */
+.service-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 48px;
+}
+
+.service-list li {
+  display: flex;
+  gap: 18px;
+  padding: 24px 0;
+  border-top: 1px solid var(--sn-line);
+}
+
+.service-list i {
+  font-size: 26px;
+  line-height: 1.2;
+  color: var(--sn-blue);
+}
+
+.service-list h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.service-list p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .service-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- CEO ---------- */
+.ceo-photo {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 10px;
+  border-bottom: 6px solid var(--sn-lime);
+}
+
+.ceo-role {
+  color: var(--sn-blue);
+  font-weight: 700;
+}
+
+/* ---------- visible FAQ ---------- */
+.faq-list {
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+.faq-item {
+  background: #fff;
+  border: 1px solid var(--sn-line);
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  color: var(--sn-blue);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  content: "\2212";
+}
+
+.faq-item h3 {
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.faq-item p {
+  margin: 0;
+  padding: 0 22px 20px;
+}
+
+/* ---------- existing components, recoloured ---------- */
+.services .service-item {
+  box-shadow: none;
+  border: 1px solid var(--sn-line);
+  border-radius: 10px;
+  padding: 32px 26px;
+}
+
+.real-estate .card {
+  border-radius: 10px;
+}
+
+.real-estate .card:before {
+  background: linear-gradient(180deg, rgba(5, 38, 77, 0) 25%, rgba(5, 38, 77, 0.95) 78%);
+}
+
+.real-estate .card .card-body .sale-rent {
+  border-color: var(--sn-lime);
+}
+
+.real-estate .card .card-body h3 {
+  border-left-color: var(--sn-lime);
+}
+
+.real-estate .card .photo-note {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 3;
+  padding: 3px 10px;
+  border-radius: 4px;
+  background: rgba(5, 38, 77, 0.78);
+  color: #fff;
+  font-size: 12px;
+}
+
+/* Card details opened on hover only, so phone users never saw them */
+@media (hover: none) {
+  .real-estate .card .card-body .card-content {
+    margin-bottom: -30px;
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
+.listing-badge.featured {
+  background: var(--sn-lime);
+  color: var(--sn-navy);
+}
+
+.btn-listing {
+  border-radius: 8px;
+}
+
+.btn-listing-primary {
+  background: var(--sn-blue);
+}
+
+.btn-listing-primary:hover {
+  background: var(--sn-navy);
+}
+
+.btn-outline-success {
+  --bs-btn-color: #0150A0;
+  --bs-btn-border-color: #0150A0;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #0150A0;
+  --bs-btn-hover-border-color: #0150A0;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #05264d;
+  --bs-btn-active-border-color: #05264d;
+  padding: 12px 16px;
+  font-weight: 600;
+}
+
+.wa-cta-box {
+  background: var(--sn-navy);
+  border-radius: 10px;
+  border-left: 6px solid var(--sn-lime);
+}
+
+.wa-cta-box .wa-cta-btn,
+.btn-listing-wa {
+  background: #0b7a43;
+  border-radius: 8px;
+}
+
+.wa-cta-box .wa-cta-btn:hover,
+.btn-listing-wa:hover {
+  background: #075e33;
+  transform: none;
+}
+
+.contact .php-email-form input[type=text],
+.contact .php-email-form input[type=tel],
+.contact .php-email-form select,
+.contact .php-email-form textarea {
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+.contact .php-email-form button[type=submit] {
+  background: #0b7a43;
+  padding: 14px 30px;
+  font-weight: 700;
+  border-radius: 8px;
+}
+
+.contact .php-email-form button[type=submit]:hover {
+  background: #075e33;
+}
+
+/* ---------- blog author ---------- */
+.blog-details-page .author-bio {
+  background: #f3f7fb;
+}
+
+/* ---------- footer ---------- */
+.footer {
+  --default-color: #c6d5e8;
+  --heading-color: #ffffff;
+  --background-color: #05264d;
+  padding: 64px 0 0;
+  font-size: 15px;
+  border-top: 5px solid var(--sn-lime);
+}
+
+.footer a {
+  color: #e6eef8;
+}
+
+.footer a:hover {
+  color: var(--sn-lime-light);
+}
+
+.footer-logo {
+  width: 150px;
+  height: auto;
+  margin-bottom: 18px;
+}
+
+.footer-about {
+  max-width: 36ch;
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 9px;
+}
+
+.footer-contact {
+  font-style: normal;
+}
+
+.footer-contact p {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.footer-contact i {
+  color: var(--sn-lime);
+}
+
+.footer .social-links a:hover {
+  color: var(--sn-lime-light);
+  border-color: var(--sn-lime-light);
+}
+
+.footer-bottom {
+  margin-top: 44px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 14px;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+/* ---------- Urdu page ---------- */
+.urdu-page main {
+  font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", "Geeza Pro", serif;
+  line-height: 2.3;
+}
+
+.urdu-page main h1,
+.urdu-page main h2,
+.urdu-page main h3 {
+  font-family: inherit;
+  line-height: 1.9;
+}
+
+.urdu-page main .page-title nav ol li + li {
+  padding-left: 0;
+  padding-right: 10px;
+}
+
+.urdu-page main .page-title nav ol li + li::before {
+  padding-right: 0;
+  padding-left: 10px;
 }

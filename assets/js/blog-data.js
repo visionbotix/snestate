@@ -1,5 +1,47 @@
 const blogPosts = [
     {
+        id: 35,
+        slug: "property-dealer-makhniyal-pir-sohawa-how-to-choose",
+        title: "Property Dealer in Makhniyal and Pir Sohawa: How to Choose One and Check the Land",
+        date: "Dec 12, 2026",
+        author: "Sardar Naseer",
+        image: "assets/img/properties/land-for-sale-pir-sohawa-islamabad-road-access-valley.jpg",
+        category: "Guides",
+        snippet: "Looking for a property dealer in Makhniyal, Pir Sohawa or Haripur? Here are the questions to ask, how to check that a company is registered, and the land checks to finish before you pay any token money.",
+        content: `
+            <p>If you want land in Makhniyal, Pir Sohawa or Haripur, the dealer you choose matters as much as the plot. These are hill areas on the border of two jurisdictions, with forest and national park land mixed in with private land. A good dealer saves you from expensive mistakes. This guide explains how to pick one, and how to check the land yourself.</p>
+
+            <p><strong>In short:</strong> choose a dealer with a registered company, an office in the area and reviews you can read. Then check the Fard, the mutation history, the land status and the access road before you pay anything.</p>
+
+            <h3>Five questions to ask any property dealer</h3>
+            <ol>
+                <li><strong>Is your company registered?</strong> Ask for the SECP registration number and check it. The Securities and Exchange Commission of Pakistan keeps a public record of registered companies.</li>
+                <li><strong>Where is your office?</strong> Someone who works in the area every day knows which tracks are legal roads and which plots have a history.</li>
+                <li><strong>Do you represent the owner?</strong> Ask to meet or speak to the owner, and match the name with the Fard.</li>
+                <li><strong>What is your commission?</strong> Get the amount, and who pays it, in writing.</li>
+                <li><strong>Can I see the documents before paying a token?</strong> If the answer is no, walk away.</li>
+            </ol>
+
+            <h3>Which side of the border is the land on?</h3>
+            <p>This is the question most buyers forget. Makhniyal is in <a href="properties-haripur.html">Haripur district</a>, Khyber Pakhtunkhwa, about 30 km from Islamabad. Its land records are with the Haripur revenue office. <a href="properties-pir-sohawa.html">Pir Sohawa</a> sits on the ridge, about 17 km from Islamabad, close to the boundary of the Margalla Hills National Park. Before anything else, find out which revenue office holds the record for the exact plot you are being shown.</p>
+
+            <h3>Land checks to finish before you pay</h3>
+            <ul>
+                <li><strong>Fard:</strong> a fresh copy of the ownership record, in the seller's name.</li>
+                <li><strong>Mutation (intiqal):</strong> the history of how the land passed to the seller.</li>
+                <li><strong>Forest and national park:</strong> confirm that the plot is private land. In Makhniyal, official documents from 2021 estimated that about 39 acres of forest land had been illegally occupied by developers (<a href="https://en.wikipedia.org/wiki/Makhniyal" target="_blank" rel="noopener">source</a>).</li>
+                <li><strong>Joint ownership:</strong> if the land has several owners, all of them must agree to the sale.</li>
+                <li><strong>Access:</strong> a legal right of way to the plot, not only a track.</li>
+                <li><strong>Size:</strong> a marla can mean 225, 250 or 272.25 square feet. Get the total in square feet.</li>
+            </ul>
+            <p>Read more in our guide on <a href="blog-details.html?post=verify-property-documents-pakistan">how to verify property documents in Pakistan</a>, and use a property lawyer for any large purchase.</p>
+
+            <h3>About SN Estate</h3>
+            <p>I run SN Estate Pvt. Ltd., so here are our own answers to the questions above. Our legal name is SN Estate (Private) Limited, registered with the SECP under CUIN 0202573 since 24 May 2022. The certificate is on our <a href="about.html#registration">About page</a>. Our office is on Monal Pir Sohawa Road, near Dino Valley, on the road from Islamabad to Makhniyal. You can read our reviews on <a href="https://www.google.com/maps?cid=13414102937075618294" target="_blank" rel="noopener">Google Maps</a>.</p>
+            <p>We deal in residential, commercial and agricultural land in <a href="properties-makhniyal.html">Makhniyal</a>, <a href="properties-pir-sohawa.html">Pir Sohawa</a>, <a href="properties-haripur.html">Haripur</a>, Murree and Islamabad. Call or WhatsApp <strong>+92 302 8866000</strong>, and ask us the same five questions.</p>
+        `
+    },
+    {
         id: 34,
         slug: "100-kanal-land-for-sale-pir-sohawa-islamabad-8-5-crore",
         title: "100 Kanal Land for Sale in Pir Sohawa for PKR 8.5 Crore: The Cheapest Way to Own Hill Land Near Islamabad",

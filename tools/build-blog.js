@@ -14,9 +14,10 @@
  */
 const fs = require('fs');
 const path = require('path');
+const shared = require('./site');
 
 const ROOT = path.resolve(__dirname, '..');
-const SITE = 'https://snestate.com';
+const { SITE, esc, waLink } = shared;
 const OUT_DIR = path.join(ROOT, 'blog');
 
 // Listing promoted in every post's sidebar. Change this when the featured property changes.
@@ -31,6 +32,8 @@ const FEATURED = {
 };
 
 const LOCATION_LINKS = [
+  ['properties-makhniyal.html', 'Land for Sale in Makhniyal'],
+  ['properties-haripur.html', 'Land & Plots for Sale in Haripur'],
   ['properties-pir-sohawa.html', 'Plot & Land for Sale in Pir Sohawa'],
   ['properties-khanpur.html', 'Plot for Sale in Khanpur & Haripur'],
   ['properties-murree.html', 'House & Plot for Sale in Murree'],
@@ -38,14 +41,13 @@ const LOCATION_LINKS = [
   ['properties.html', 'All Properties Near Islamabad'],
 ];
 
-const TAGS = ['Pir Sohawa', 'Khanpur', 'Haripur', 'Murree', 'Abbottabad', 'Islamabad', 'Rawalpindi',
+const TAGS = ['Makhniyal', 'Pir Sohawa', 'Khanpur', 'Haripur', 'Murree', 'Abbottabad', 'Islamabad', 'Rawalpindi',
   'Cheap', 'Farmhouse', 'Kanal', 'Marla', 'Installments', 'Investment', 'Bahria Town', 'DHA'];
 
 // ---------------------------------------------------------------- load data
 const src = fs.readFileSync(path.join(ROOT, 'assets/js/blog-data.js'), 'utf8');
 const blogPosts = new Function(src + '\nreturn blogPosts;')();
 
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const postUrl = (p) => `${SITE}/blog/${p.slug}.html`;
 const isoDate = (d) => {
   const t = new Date(d);
@@ -66,6 +68,10 @@ function fromBlogDir(url) {
 }
 const rewriteContent = (html) => html.replace(/(href|src)="([^"]*)"/g, (_, a, u) => `${a}="${fromBlogDir(u)}"`);
 
+// Only Sardar Naseer is a named author; every other byline is published as the company team.
+for (const p of blogPosts) if (p.author !== shared.COMPANY.ceo) p.author = 'SN Estate Team';
+const byCeo = (p) => p.author === shared.COMPANY.ceo;
+
 // Check every internal post link points at a real post
 const slugs = new Set(blogPosts.map((p) => p.slug));
 for (const p of blogPosts) {
@@ -75,100 +81,12 @@ for (const p of blogPosts) {
   }
 }
 
-const waLink = (text) => `https://wa.me/923028866000?text=${encodeURIComponent(text)}`;
 
 // ---------------------------------------------------------------- shared chunks
-const header = (P) => `  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-      <a href="${P}index.html" class="logo d-flex align-items-center">
-        <img src="${P}assets/img/logo.png" alt="SN Estate logo" class="navbar-logo">
-      </a>
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="${P}index.html">Home</a></li>
-          <li><a href="${P}about.html">About</a></li>
-          <li><a href="${P}services.html">Services</a></li>
-          <li><a href="${P}properties.html">Properties</a></li>
-          <li><a href="${P}blog.html" class="active">Blog</a></li>
-          <li><a href="${P}contact.html">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-    </div>
-  </header>`;
-
-const footer = (P) => `  <footer id="footer" class="footer light-background">
-    <div class="container">
-      <div class="row gy-3">
-        <div class="col-lg-3 col-md-6 d-flex">
-          <i class="bi bi-geo-alt icon"></i>
-          <div class="address">
-            <h4>Address</h4>
-            <p>Monal Pir Sohawa Road,</p>
-            <p>Near Dino Valley, Islamabad</p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 d-flex">
-          <i class="bi bi-telephone icon"></i>
-          <div>
-            <h4>Contact</h4>
-            <p>
-              <strong>Phone:</strong> <span><a href="tel:+923028866000">+92 302 8866000</a></span><br>
-              <strong>Email:</strong> <span><a href="mailto:info@snestate.com">info@snestate.com</a></span><br>
-            </p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 d-flex">
-          <i class="bi bi-clock icon"></i>
-          <div>
-            <h4>Opening Hours</h4>
-            <p>
-              <strong>Mon-Sat:</strong> <span>10AM - 10PM</span><br>
-              <strong>Sunday:</strong> <span>11AM - 9PM</span><br>
-            </p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6">
-          <h4>Follow Us</h4>
-          <div class="social-links d-flex">
-            <a href="https://www.youtube.com/@snestates" class="youtube" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-            <a href="https://www.facebook.com/snestate1" class="facebook" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-            <a href="https://www.instagram.com/snestate1/profilecard/?igsh=azBla3V2dHoxY3J1" class="instagram" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-            <a href="https://wa.me/923028866000" class="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="container copyright text-center mt-4">
-      <p>© <span>Copyright</span> <strong class="px-1 sitename">SN Estate</strong> <span>All Rights Reserved</span></p>
-      <div class="credits">Designed by <a href="https://visionbotix.com/">Visionbotix</a></div>
-    </div>
-  </footer>`;
-
-const scripts = (P) => `  <a href="${waLink('Hello SN Estate, I read your blog and I am interested in a property. Please share details.')}" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <span class="wa-label">Quick Enquiry</span>
-    <i class="bi bi-whatsapp"></i>
-  </a>
-
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
-  <div id="preloader"></div>
-
-  <script src="${P}assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="${P}assets/vendor/aos/aos.js"></script>
-  <script src="${P}assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="${P}assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="${P}assets/js/main.js"></script>`;
-
-const headAssets = (P) => `  <link href="${P}assets/img/favicon.ico" rel="icon">
-  <link href="${P}assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link href="${P}assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="${P}assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="${P}assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="${P}assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="${P}assets/css/main.css" rel="stylesheet">`;
+// Header, footer and stylesheets come from tools/site.js so they match the rest of the site.
+const header = (P) => shared.header(P, 'blog.html');
+const footer = (P) => shared.footer(P, 'Hello SN Estate, I read your blog and I am interested in a property. Please share details.');
+const headAssets = (P) => shared.headAssets(P);
 
 const featuredWidget = (P) => `          <div class="blog-widget featured-widget mb-4">
             <h4 class="widget-title">Featured Property</h4>
@@ -229,8 +147,10 @@ function renderPost(post) {
       image: img,
       datePublished: date,
       dateModified: date,
-      author: { '@type': 'Person', name: post.author, url: `${SITE}/about.html` },
-      publisher: { '@type': 'Organization', name: 'SN Estate', logo: { '@type': 'ImageObject', url: `${SITE}/assets/img/logo.png` } },
+      author: byCeo(post)
+        ? { '@type': 'Person', '@id': shared.CEO_ID, name: post.author, jobTitle: 'CEO, SN Estate Pvt. Ltd.', url: `${SITE}/about.html` }
+        : { '@type': 'Organization', '@id': shared.ORG_ID, name: shared.COMPANY.name, url: `${SITE}/` },
+      publisher: { '@type': 'RealEstateAgent', '@id': shared.ORG_ID, name: shared.COMPANY.name, url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/assets/img/logo.png` } },
       mainEntityOfPage: { '@type': 'WebPage', '@id': url },
       articleSection: post.category,
     },
@@ -292,7 +212,7 @@ ${header(P)}
 
   <main class="main">
 
-    <div class="page-title" data-aos="fade">
+    <div class="page-title">
       <div class="heading">
         <div class="container">
           <div class="row d-flex justify-content-center text-center">
@@ -346,19 +266,20 @@ ${rewriteContent(post.content)}
             </div>
           </article>
 
-          <div class="author-bio mt-5 p-4 bg-light rounded">
+${byCeo(post) ? `          <div class="author-bio mt-5 p-4 rounded">
             <div class="d-flex align-items-start">
-              <img src="${P}assets/img/team/team-1.jpg" class="rounded-circle me-3" alt="${esc(post.author)}, SN Estate"
+              <img src="${P}assets/img/team/team-1.jpg" class="rounded-circle me-3" alt="Sardar Naseer, CEO of SN Estate"
                 style="width: 80px; height: 80px; object-fit: cover;" loading="lazy">
               <div>
                 <h2 class="h4 mb-1">${esc(post.author)}</h2>
-                <p class="text-muted mb-2">CEO, SN Estate</p>
-                <p class="mb-0 small">Over two decades of experience buying and selling plots, land and houses across
-                  Islamabad, Pir Sohawa, Murree, Khanpur and Abbottabad.</p>
+                <p class="text-muted mb-2">CEO, SN Estate Pvt. Ltd.</p>
+                <p class="mb-0 small">Over two decades of experience buying and selling plots, land and houses in
+                  Makhniyal, Pir Sohawa, Haripur, Murree, Abbottabad and Islamabad.
+                  <a href="${P}about.html#sardar-naseer">About the author</a></p>
               </div>
             </div>
           </div>
-
+` : ''}
           <div class="related-posts mt-5">
             <h2 class="h3 mb-4">Related Posts</h2>
             <div class="row g-3">
@@ -400,8 +321,6 @@ ${categoriesList(P)}
   </main>
 
 ${footer(P)}
-
-${scripts(P)}
 
 </body>
 
