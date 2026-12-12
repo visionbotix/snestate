@@ -137,6 +137,7 @@ function renderPost(post) {
   const url = postUrl(post);
   const img = `${SITE}/${post.image}`;
   const date = isoDate(post.date);
+  const modified = isoDate(post.updated || post.date);
   const title = `${post.title} | SN Estate`;
   // Search engines want roughly 150-160 characters; short snippets get a longer metaDescription in blog-data.js.
   const metaDesc = post.metaDescription || post.snippet;
@@ -148,7 +149,7 @@ function renderPost(post) {
       description: metaDesc,
       image: img,
       datePublished: date,
-      dateModified: date,
+      dateModified: modified,
       author: byCeo(post)
         ? { '@type': 'Person', '@id': shared.CEO_ID, name: post.author, jobTitle: 'CEO, SN Estate Pvt. Ltd.', url: `${SITE}/about.html` }
         : { '@type': 'Organization', '@id': shared.ORG_ID, name: shared.COMPANY.name, url: `${SITE}/` },
@@ -196,6 +197,7 @@ function renderPost(post) {
   <meta property="og:description" content="${esc(metaDesc)}">
   <meta property="og:image" content="${img}">
   <meta property="article:published_time" content="${date}">
+  <meta property="article:modified_time" content="${modified}">
   <meta property="article:section" content="${esc(post.category)}">
 
   <meta name="twitter:card" content="summary_large_image">
@@ -248,7 +250,7 @@ ${header(P)}
             <div class="meta-top mb-4 text-muted text-uppercase small">
               <ul class="list-inline mb-0">
                 <li class="list-inline-item me-4"><i class="bi bi-person me-1"></i> ${esc(post.author)}</li>
-                <li class="list-inline-item me-4"><i class="bi bi-calendar me-1"></i> <time datetime="${date}">${esc(post.date)}</time></li>
+                <li class="list-inline-item me-4"><i class="bi bi-calendar me-1"></i> ${post.updated ? `Updated <time datetime="${modified}">${esc(post.updated)}</time>` : `<time datetime="${date}">${esc(post.date)}</time>`}</li>
                 <li class="list-inline-item"><i class="bi bi-folder me-1"></i> <a href="${catUrl(post.category, P)}">${esc(post.category)}</a></li>
               </ul>
             </div>
@@ -378,7 +380,7 @@ replaceRegion('blog.html', 'BLOG-TAGS', tagsList(''));
 // sitemap.xml
 replaceRegion('sitemap.xml', 'BLOG-POSTS', blogPosts.map((p) => `  <url>
     <loc>${postUrl(p)}</loc>
-    <lastmod>${isoDate(p.date)}</lastmod>
+    <lastmod>${isoDate(p.updated || p.date)}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
