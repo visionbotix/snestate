@@ -685,6 +685,7 @@ const blogPosts = [
         image: "assets/img/properties/property-1.jpg",
         category: "Investment",
         snippet: "Looking for a cheap plot for sale in Islamabad? Discover 7 budget-friendly locations where you can buy affordable plots and land in the capital city.",
+        metaDescription: "Looking for a cheap plot for sale in Islamabad? Compare 7 affordable locations, including Zone 4 and 5, I-14, I-15, B-17, G-15, G-16, Rawat and Pir Sohawa.",
         content: `
             <p>Finding a <strong>cheap plot for sale in Islamabad</strong> is no longer just a dream. As the city expands into new zones and sectors, pockets of genuinely affordable land have opened up for first-time buyers and smart investors alike. Whether you are looking for a residential plot to build your family home or a small commercial piece of land, Islamabad still offers incredible value if you know where to look.</p>
 
@@ -1058,6 +1059,7 @@ const blogPosts = [
         image: "assets/img/properties/pir-sohawa.jpg",
         category: "Plot Files & Land",
         snippet: "Looking for plots for sale in Pir Sohawa? Discover cheap plots and land for sale in Pir Sohawa and the surrounding hilly areas of Islamabad.",
+        metaDescription: "Cheap plots and land for sale in Pir Sohawa and the hills around Islamabad: why buyers want a cooler place near the city, and how to find an affordable plot.",
         content: `
             <p>If you're seeking a cold place near Islamabad that offers serene natural beauty, the hilly areas like Pir Sohawa and its surrounding regions are becoming top destinations for real estate investors and home buyers.</p>
             <h3>Why Invest in Hilly Areas?</h3>
@@ -1097,6 +1099,7 @@ const blogPosts = [
         image: "assets/img/properties/property-1.jpg",
         category: "Investment",
         snippet: "Discover the most promising sectors for real estate investment in the capital city this year. From commercial hubs to residential societies...",
+        metaDescription: "Where to invest in Islamabad real estate in 2026: commercial space in Zone 1, new residential societies near the airport and high-rise apartments in Gulberg.",
         content: `
             <p>As we step into 2026, Islamabad's real estate market continues to show resilience and growth. With new infrastructure projects and increasing urbanization, the capital city offers lucrative opportunities for both residential and commercial investments.</p>
             <h3>1. Commercial Hubs in Zone 1</h3>
@@ -1116,6 +1119,7 @@ const blogPosts = [
         image: "assets/img/properties/property-2.jpg",
         category: "Residential",
         snippet: "Escape the heat and secure a profitable asset. Learn why buying a vacation home in Murree is a smart financial move...",
+        metaDescription: "Thinking of a vacation home in Murree? See how summer tourism supports rental income and how new expressways have made weekend trips to the hills much quicker.",
         content: `
             <p>Murree has always been the go-to destination for escaping the scorching summer heat. But beyond tourism, it serves as a prime real estate investment hub.</p>
             <h3>Rising Tourism Demand</h3>
@@ -1133,6 +1137,7 @@ const blogPosts = [
         image: "assets/img/properties/property-3.jpg",
         category: "Construction",
         snippet: "Building a house? Here are the critical factors to consider, from choosing the right materials to hiring reliable contractors...",
+        metaDescription: "Building a house in Pakistan? Start with soil testing to get the foundation right, then choose Grade A bricks and steel to avoid costly maintenance later on.",
         content: `
             <p>Construction is a complex process. Here are key tips to ensure your project runs smoothly.</p>
             <h3>1. Soil Testing</h3>
@@ -1150,6 +1155,7 @@ const blogPosts = [
         image: "assets/img/properties/property-1.jpg",
         category: "Market Trends",
         snippet: "A detailed comparison of price trends, appreciation rates, and buyer preferences for small vs medium-sized plots in Rawalpindi.",
+        metaDescription: "5 Marla or 10 Marla plot in Rawalpindi? Compare affordability, buyer demand and living space to decide which size suits your budget and your growing family.",
         content: `
             <p>Rawalpindi's market is buzzing with activity. We analyze the price trends of 5 and 10 Marla plots.</p>
             <h3>Affordability vs Space</h3>
@@ -1165,6 +1171,7 @@ const blogPosts = [
         image: "assets/img/properties/property-2.jpg",
         category: "Apartments",
         snippet: "Gulberg Greens is transforming from a farmhouses-only zone to a hub of luxury vertical living. Is it time to shift to apartments?",
+        metaDescription: "Gulberg Greens in Islamabad is moving from farmhouses to high-rise apartments. See what the new towers offer families, from gyms and pools to community centers.",
         content: `
             <p>Gulberg Greens is witnessing a vertical revolution. High-end apartment complexes are redefining luxury living in Islamabad.</p>
             <h3>Lifestyle Amenities</h3>
@@ -1180,6 +1187,7 @@ const blogPosts = [
         image: "assets/img/properties/property-3.jpg",
         category: "Residential",
         snippet: "The ultimate showdown between the two giants of Pakistani real estate. We compare amenities, security, and community lifestyle.",
+        metaDescription: "Bahria Town or DHA? Compare Bahria's looks, theme parks and power supply with DHA's strict regulations, wider roads and resale value before you choose a home.",
         content: `
             <p>Both Bahria Town and DHA offer premium living standards, but they cater to different lifestyles.</p>
             <h3>Bahria Town</h3>
@@ -1197,6 +1205,7 @@ const blogPosts = [
         image: "assets/img/properties/property-1.jpg",
         category: "Investment",
         snippet: "Commercial real estate offers higher returns but comes with higher risks. Here is what you need to know before signing the deal.",
+        metaDescription: "Commercial plots in Pakistan can return more than residential ones, but need more capital and patience. See why location decides whether you find good tenants.",
         content: `
             <p>Commercial plots can yield 3x returns compared to residential ones, but they require a larger capital and patience.</p>
             <h3>Location is Key</h3>
@@ -1212,6 +1221,7 @@ const blogPosts = [
         image: "assets/img/properties/property-2.jpg",
         category: "Legal Advice",
         snippet: "Don't get scammed. A step-by-step guide to verifying Fard, Registry, and NOC status before buying any land.",
+        metaDescription: "How to verify property documents in Pakistan before you buy: check the Fard with the Patwari or land record center, and confirm a society's NOC with CDA/RDA.",
         content: `
             <p>Real estate scams are common. Always verify the 'Fard' from the local Patwari or land record center.</p>
             <h3>Check NOC Status</h3>
@@ -1227,6 +1237,7 @@ const blogPosts = [
         image: "assets/img/properties/property-3.jpg",
         category: "Housing Societies",
         snippet: "Analyzing the smart features of Capital Smart City and why it stands out as the first smart city of Pakistan.",
+        metaDescription: "What makes Capital Smart City near Islamabad different? A look at its planned smart features, from automated traffic control to free Wi-Fi, and its potential.",
         content: `
             <p>Capital Smart City aims to integrate technology with urban planning. From automated traffic control to free Wi-Fi spots.</p>
             <h3>Investment Potential</h3>
@@ -1242,6 +1253,7 @@ const blogPosts = [
         image: "assets/img/properties/property-1.jpg",
         category: "Market Trends",
         snippet: "How the new Ring Road project is boosting property prices in Adyala, Chakri, and surrounding areas.",
+        metaDescription: "How the Rawalpindi Ring Road is changing property demand, and why housing societies near the Adyala and Chakri interchanges are drawing buyers and investors.",
         content: `
             <p>The Rawalpindi Ring Road is a game-changer. It connects remote areas to the city center, driving up demand.</p>
             <h3>Focus Areas</h3>
@@ -1257,6 +1269,7 @@ const blogPosts = [
         image: "assets/img/properties/property-2.jpg",
         category: "Guides",
         snippet: "Living abroad? Here is how you can safely invest in Pakistani real estate without being physically present.",
+        metaDescription: "Living abroad and buying property in Pakistan? How Roshan Digital Accounts make investing easier, and who to trust when you need to give a Power of Attorney.",
         content: `
             <p>Overseas Pakistanis are the backbone of the real estate sector. Roshan Digital Accounts have made investing easier.</p>
             <h3>Power of Attorney</h3>
@@ -1272,6 +1285,7 @@ const blogPosts = [
         image: "assets/img/properties/property-3.jpg",
         category: "Housing Societies",
         snippet: "A closer look at Park View City's botanical gardens, scenic views, and why it's a favorite for nature lovers.",
+        metaDescription: "Park View City near Bani Gala, Islamabad: what the society offers families and nature lovers, including its botanical garden, IMAX cinema and scenic views.",
         content: `
             <p>Located near Bani Gala, Park View City offers breathtaking views and a serene environment.</p>
             <h3>Amenities</h3>
@@ -1287,6 +1301,7 @@ const blogPosts = [
         image: "assets/img/properties/property-1.jpg",
         category: "Construction",
         snippet: "A grey structure vs finishing cost analysis for a 1 Kanal house in Islamabad/Rawalpindi.",
+        metaDescription: "House construction cost in 2026 for a 1 Kanal home in Islamabad or Rawalpindi: PKR 8-10 million for the grey structure, plus PKR 10-15 million for finishing.",
         content: `
             <p>Inflation has impacted construction costs. A grey structure for a 1 Kanal house now averages between 8-10 Million PKR.</p>
             <h3>Finishing Costs</h3>
@@ -1302,6 +1317,7 @@ const blogPosts = [
         image: "assets/img/properties/property-2.jpg",
         category: "Investment",
         snippet: "Addressing the rumors and analyzing the development status of the Blue World City project.",
+        metaDescription: "Is Blue World City safe to invest in? What to look at first: its approval status, development on the ground, and why buyers should plan to hold for 5-7 years.",
         content: `
             <p>Blue World City is attracting budget investors. But is it safe? We look at the approval status and on-ground development.</p>
             <h3>Long Term Bet</h3>
@@ -1317,6 +1333,7 @@ const blogPosts = [
         image: "assets/img/properties/property-3.jpg",
         category: "Legal Advice",
         snippet: "Understanding CVT, Stamp Duty, and Gain Tax changes in the 2025-2026 budget.",
+        metaDescription: "Property tax in Pakistan in 2026: how revised transfer tax slabs affect your net profit, and why non-filers pay far more withholding tax when buying property.",
         content: `
             <p>The government has revised tax slabs for real estate transfer. Understanding these is crucial for calculating your net profit.</p>
             <h3>Filer vs Non-Filer</h3>
