@@ -17,6 +17,8 @@ const COMPANY = {
   ceo: 'Sardar Naseer',
   phone: '+92 302 8866000',
   tel: '+923028866000',
+  phone2: '+92 343 8866000', // the number on the Google Maps profile; calls only, WhatsApp uses the first
+  tel2: '+923438866000',
   wa: '923028866000',
   email: 'info@snestate.com',
   street: 'Monal Pir Sohawa Road, Near Dino Valley',
@@ -63,7 +65,7 @@ const orgNode = {
   logo: { '@type': 'ImageObject', url: `${SITE}/assets/img/logo.png`, width: 440, height: 340 },
   image: `${SITE}/assets/img/banners/sn-estate-share-card.jpg`,
   description: COMPANY.description,
-  telephone: COMPANY.tel,
+  telephone: [COMPANY.tel, COMPANY.tel2],
   email: COMPANY.email,
   foundingDate: COMPANY.incorporated,
   identifier: { '@type': 'PropertyValue', propertyID: 'SECP Corporate Unique Identification No. (CUIN)', value: COMPANY.cuin },
@@ -77,7 +79,7 @@ const orgNode = {
   },
   geo: { '@type': 'GeoCoordinates', latitude: COMPANY.geo.lat, longitude: COMPANY.geo.lng },
   hasMap: COMPANY.map,
-  contactPoint: { '@type': 'ContactPoint', telephone: COMPANY.tel, contactType: 'sales', areaServed: 'PK' },
+  contactPoint: [COMPANY.tel, COMPANY.tel2].map((t) => ({ '@type': 'ContactPoint', telephone: t, contactType: 'sales', areaServed: 'PK' })),
   openingHoursSpecification: [
     { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: COMPANY.hours.week[0], closes: COMPANY.hours.week[1] },
     { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Sunday', opens: COMPANY.hours.sunday[0], closes: COMPANY.hours.sunday[1] },
@@ -199,7 +201,7 @@ ${NAV.map(([u, t]) => `            <li><a href="${P}${u}">${t}</a></li>`).join('
           <h4>Contact</h4>
           <address class="footer-contact">
             <p><i class="bi bi-geo-alt"></i><a href="${COMPANY.map}" target="_blank" rel="noopener">${COMPANY.street}, ${COMPANY.city}</a></p>
-            <p><i class="bi bi-telephone"></i><a href="tel:${COMPANY.tel}">${COMPANY.phone}</a></p>
+            <p><i class="bi bi-telephone"></i><span><a href="tel:${COMPANY.tel}">${COMPANY.phone}</a><br><a href="tel:${COMPANY.tel2}">${COMPANY.phone2}</a></span></p>
             <p><i class="bi bi-envelope"></i><a href="mailto:${COMPANY.email}">${COMPANY.email}</a></p>
             <p><i class="bi bi-clock"></i><span>Mon-Sat: ${COMPANY.hours.week[2]}<br>Sunday: ${COMPANY.hours.sunday[2]}</span></p>
           </address>

@@ -73,6 +73,7 @@ fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# ${C.name}
 - Chief Executive Officer: ${C.ceo}
 - Office: ${C.street}, ${C.city}, Pakistan
 - Phone and WhatsApp: ${C.phone}
+- Second phone: ${C.phone2}
 - Email: ${C.email}
 - Hours: Monday to Saturday ${C.hours.week[2]}, Sunday ${C.hours.sunday[2]}
 - Map: ${C.map}
