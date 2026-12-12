@@ -3521,8 +3521,10 @@ section,
 
 /* ---------- CEO ---------- */
 .ceo-photo {
+  display: block;
   width: 100%;
   max-width: 420px;
+  height: auto;
   border-radius: 10px;
   border-bottom: 6px solid var(--sn-lime);
 }

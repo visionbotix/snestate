@@ -8,7 +8,7 @@
  * After editing, run:  node tools/build-site.js && node tools/build-blog.js
  */
 const SITE = 'https://snestate.com';
-const ASSET_VERSION = '20261212'; // bump when main.css or main.js changes
+const ASSET_VERSION = '20261212b'; // bump when main.css or main.js changes
 
 const COMPANY = {
   name: 'SN Estate Pvt. Ltd.',
